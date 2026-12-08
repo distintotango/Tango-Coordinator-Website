@@ -1025,7 +1025,7 @@
   // the demo's own copies (their /start page shows a QR code). Empty = that card and button stay hidden.
   const GUIDE_NUMBER = "", GUIDE_ADDRESS = "", DEMO_NUMBER = "", DEMO_ADDRESS = "";
   // Alorden's own website (e.g. "https://alorden.com"). Empty = the footer link stays hidden.
-  const ALORDEN_ADDRESS = "";
+  const ALORDEN_ADDRESS = "https://alorden-website.vercel.app/";
   if (ALORDEN_ADDRESS) document.querySelectorAll(".alorden-link").forEach(s => { s.querySelector("a").href = ALORDEN_ADDRESS; s.hidden = false; });
   const chat = (number, text) => "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
   const show = (selector, href) => document.querySelectorAll(selector).forEach(a => { if (href) a.href = href; a.hidden = false; });
