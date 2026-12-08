@@ -4,7 +4,7 @@ The public website of Tango Coordinator, Alorden's WhatsApp assistant for tango 
 
 - `index.html`: the English page (the source).
 - `es/`, `pt/`, `it/`, `fr/`: the same page in Spanish, Portuguese, Italian and French, written by `build_languages.py` from `i18n/<code>.json`. Do not edit them by hand.
-- `guide/`: the La Ronda city guide page (English).
+- La Ronda's page lives in its own repository, distintotango/La-Ronda-Website (https://la-ronda-website.vercel.app): the "More about La Ronda" button links there.
 - `brand/`: the logo files.
 
 ## Changing the text

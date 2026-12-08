@@ -84,7 +84,6 @@ def build(code: str, source: str, spans: list[tuple[int, int]]) -> tuple[str, li
         elif english not in KEEP_ENGLISH:
             missing.append(english)
     page = page.replace('<html lang="en">', f'<html lang="{code}">', 1)
-    page = page.replace('href="guide/"', 'href="../guide/"')  # the guide's page is English only, at the top level
     page = re.sub(r"<title>.*?</title>", f"<title>{words['__title']}</title>", page, count=1, flags=re.S)
     page = re.sub(r'<meta name="description" content="[^"]*">',
                   f'<meta name="description" content="{words["__description"]}">', page, count=1)
