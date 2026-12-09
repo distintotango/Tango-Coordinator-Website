@@ -1092,14 +1092,16 @@
  "Only WhatsApp's own charges, which it bills to your own account like a phone bill, so they sit outside the price of our service. They depend on the kind and number of messages and on your country: ask us for the current rates. You set a monthly cap so it can never run away, and your usage page shows what was sent.": "Solo las tarifas propias de WhatsApp, que cobra en tu propia cuenta como una factura de teléfono, así que quedan fuera del precio de nuestro servicio. Dependen del tipo y el número de mensajes y de tu país: pídenos las tarifas actuales. Tú fijas un límite mensual para que nunca se dispare, y tu página de uso muestra lo que se envió.",
  "The AI assistant": "El asistente de IA",
  "Try it": "Pruébalo",
- "Be one of Jane's dancers for a minute.": "Sé uno de los bailarines de Jane durante un minuto.",
- "Tap a message, or type one. Every reply here was written by the real assistant for a made-up school, Jane's Tango, by fixed rules alone: no AI, the same answers your dancers would get.": "Toca un mensaje o escribe uno. Cada respuesta la escribió el asistente real para una escuela inventada, Jane's Tango, solo con reglas fijas: sin IA, las mismas respuestas que recibirían tus bailarines.",
  "Send": "Enviar",
  "Type a message": "Escribe un mensaje",
  "This demo only knows the messages above. In the real assistant, this would go to the AI, which answers within the school's bookings.": "Esta demo solo conoce los mensajes de arriba. En el asistente real, esto iría a la IA, que responde dentro de las reservas de la escuela.",
  "Tap a message to start.": "Toca un mensaje para empezar.",
  "Message a made-up school as a dancer, then send \"teacher\" and run it yourself for two hours. Nothing you do reaches anyone else. It's by invitation: ask us, and we'll send you yours.": "Escribe a una escuela inventada como bailarín, luego envía \"teacher\" y dirígela tú durante dos horas. Nada de lo que hagas llega a nadie más. Es por invitación: pídenosla y te enviaremos la tuya.",
- "Nothing you type leaves this page. Messages this demo doesn't know would go to the AI in the real assistant, which only ever talks about the school's bookings. The example is in English. To try the whole assistant, with the AI and the teacher's side, <a href=\"#contact\">ask us for an invitation</a>.": "Nada de lo que escribes sale de esta página. Los mensajes que esta demo no conoce irían a la IA en el asistente real, que solo habla de las reservas de la escuela. El ejemplo está en inglés. Para probar el asistente completo, con la IA y el lado del profesor, <a href=\"#contact\">pídenos una invitación</a>.",
  "Ask to try the demo": "Pide probar la demo",
- "Ask for an invitation": "Pide una invitación"
+ "Ask for an invitation": "Pide una invitación",
+ "Be one of Jane's dancers, or Jane, for a minute.": "Sé uno de los bailarines de Jane, o Jane, durante un minuto.",
+ "Tap a message, or type one. Every reply here was written by the real assistant for a made-up school, Jane's Tango, by fixed rules alone: no AI, the same answers your dancers, and you, would get.": "Toca un mensaje o escribe uno. Cada respuesta la escribió el asistente real para una escuela inventada, Jane's Tango, solo con reglas fijas: sin IA, las mismas respuestas que recibirían tus bailarines, y tú.",
+ "As a dancer": "Como bailarín",
+ "As the teacher": "Como profesor",
+ "Nothing you type leaves this page. Messages this demo doesn't know would go to the AI in the real assistant, which only ever talks about the school's bookings. The example is in English. To try the whole assistant, with the AI and everything the teacher can change, <a href=\"#contact\">ask us for an invitation</a>.": "Nada de lo que escribes sale de esta página. Los mensajes que esta demo no conoce irían a la IA en el asistente real, que solo habla de las reservas de la escuela. El ejemplo está en inglés. Para probar el asistente completo, con la IA y todo lo que el profesor puede cambiar, <a href=\"#contact\">pídenos una invitación</a>."
 }
