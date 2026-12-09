@@ -91,7 +91,7 @@ def build(code: str, source: str, spans: list[tuple[int, int]]) -> tuple[str, li
     page = page.replace('aria-pressed="true" title="English"', 'aria-pressed="false" title="English"')
     page = re.sub(rf'(data-lang="{code}" lang="{code}") aria-pressed="false"', r'\1 aria-pressed="true"', page)
     flag = re.search(rf'data-lang="{code}"[^>]*><svg class="flag"[^>]*>(.*?)</svg>', page, re.S).group(1)
-    page = re.sub(r'(<summary aria-label="Language"><svg class="flag"[^>]*>).*?(</svg><span>)EN(</span>)',
+    page = re.sub(r'(<summary title="Language"><svg class="flag"[^>]*>).*?(</svg><span>)EN(</span>)',
                   lambda m: m.group(1) + flag + m.group(2) + code.upper() + m.group(3), page, count=1, flags=re.S)
     return page, missing
 
