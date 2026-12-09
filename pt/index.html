@@ -488,7 +488,7 @@
       <div class="ctas">
         <a class="btn btn-primary" href="#what-you-do">Conte o que você faz</a>
         <a class="btn btn-ghost" href="#how">Veja como funciona</a>
-        <a class="btn btn-wa demo-try" hidden href="https://wa.me/?text=Hi!%20I%27d%20like%20to%20try%20the%20demo">Experimente a demo no WhatsApp</a>
+        <a class="btn btn-wa demo-try" hidden href="https://wa.me/?text=Hi!%20I%27d%20like%20to%20try%20the%20demo">Peça para experimentar a demo</a>
       </div>
       <p class="note">Nada para você configurar ou aprender: fazemos tudo. Você manda WhatsApps, ou toca no seu app.</p>
     </div>
@@ -679,7 +679,7 @@
         <form class="try-form" id="try-form" autocomplete="off"><input id="try-input" maxlength="120"><span id="try-placeholder" hidden>Escreva uma mensagem</span><button type="submit">Enviar</button></form>
         <p id="try-start" hidden>Toque numa mensagem para começar.</p>
         <p id="try-note" hidden>Esta demo só conhece as mensagens acima. No assistente real, isto iria para a IA, que responde dentro das reservas da escola.</p>
-        <p class="small">Nada do que escreve sai desta página. As mensagens que esta demo não conhece iriam para a IA no assistente real, que só fala das reservas da escola. O exemplo está em inglês.</p>
+        <p class="small">Nada do que escreve sai desta página. As mensagens que esta demo não conhece iriam para a IA no assistente real, que só fala das reservas da escola. O exemplo está em inglês. Para experimentar o assistente completo, com a IA e o lado do professor, <a href="#contact">peça-nos um convite</a>.</p>
       </div>
       <div class="phone"><div class="screen"><div class="chat-head"><span class="avatar">JT</span><span><b>Jane's Tango</b><small>assistente automático</small></span></div><div class="chat" id="try-chat" aria-live="polite"></div></div></div>
       <script type="application/json" id="demo-chat">{
@@ -919,7 +919,7 @@
     <p class="lead">Toque num botão no celular ou escaneie o código no computador: o WhatsApp abre com a primeira mensagem já escrita. Sua primeira mensagem basta, então não há formulário de cadastro nem nada para lembrar.</p>
     <div class="start-cols">
       <div class="site-card dancers start-card start-guide" hidden><h3>Dançarinos: La Ronda, o guia da cidade</h3><p>Pergunte o que tem hoje à noite ou neste fim de semana, escolha um e você vai direto para o assistente do organizador para reservar. Já dança com a gente? Abra seu perfil.</p><a class="btn btn-wa wa-guide" href="#">Pergunte o que tem</a><a class="btn btn-ghost wa-guide-profile" href="#">Abrir meu perfil de dançarino</a><a class="btn btn-ghost start-guide-qr" hidden href="#">Escanear um código QR</a></div>
-      <div class="site-card owners start-card start-demo" hidden><h3>Professores e organizadores: experimentem</h3><p>Escreva para uma escola fictícia como dançarino, depois envie "teacher" e administre-a você mesmo por duas horas. Nada do que você fizer chega a outras pessoas.</p><a class="btn btn-wa wa-demo" href="#">Experimentar a demo</a><a class="btn btn-ghost start-demo-qr" hidden href="#">Escanear um código QR</a></div>
+      <div class="site-card owners start-card start-demo" hidden><h3>Professores e organizadores: experimentem</h3><p>Escreva para uma escola fictícia como dançarino, depois envie "teacher" e administre-a você mesmo por duas horas. Nada do que você fizer chega a outras pessoas. É por convite: peça-nos e enviaremos o seu.</p><a class="btn btn-wa wa-demo" href="#">Peça um convite</a></div>
     </div>
   </div>
 </section>
@@ -1118,9 +1118,11 @@
 </footer>
 
 <script>
-  // Start on WhatsApp: the numbers without + or spaces (e.g. "447700900000") and the web addresses of the guide's and
-  // the demo's own copies (their /start page shows a QR code). Empty = that card and button stay hidden.
-  const GUIDE_NUMBER = "", GUIDE_ADDRESS = "", DEMO_NUMBER = "", DEMO_ADDRESS = "";
+  // Start on WhatsApp: the numbers without + or spaces (e.g. "447700900000") and the web address of the guide's own
+  // copy (its /start page shows a QR code). Empty = that card and button stay hidden. The demo is by invitation
+  // (9 Dec 2026, the owner: the AI is Alorden's cost): once DEMO_ON is true its buttons ask for an invitation on
+  // ASK_NUMBER, the number in "Message us on WhatsApp"; the invitation itself, with the demo's number, comes from the HQ.
+  const GUIDE_NUMBER = "", GUIDE_ADDRESS = "", DEMO_ON = false, ASK_NUMBER = "447905188650";
   // Alorden's own website (e.g. "https://alorden.com"). Empty = the footer link stays hidden.
   const ALORDEN_ADDRESS = "https://alorden-website.vercel.app/";
   if (ALORDEN_ADDRESS) document.querySelectorAll(".alorden-link").forEach(s => { s.querySelector("a").href = ALORDEN_ADDRESS; s.hidden = false; });
@@ -1132,11 +1134,10 @@
     show(".wa-guide-profile", chat(GUIDE_NUMBER, "my profile"));
     if (GUIDE_ADDRESS) show(".start-guide-qr", GUIDE_ADDRESS + "/start");
   }
-  if (DEMO_NUMBER) {
+  if (DEMO_ON) {
     show(".start-demo"); show("#start");
-    show(".wa-demo", chat(DEMO_NUMBER, "Hi! I'd like to try the demo"));
-    show(".demo-try", chat(DEMO_NUMBER, "Hi! I'd like to try the demo"));
-    if (DEMO_ADDRESS) show(".start-demo-qr", DEMO_ADDRESS + "/start");
+    show(".wa-demo", chat(ASK_NUMBER, "Hi! I'd like an invitation to try the demo"));
+    show(".demo-try", chat(ASK_NUMBER, "Hi! I'd like an invitation to try the demo"));
   }
 </script>
 <script>
