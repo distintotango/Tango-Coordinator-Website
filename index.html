@@ -270,6 +270,23 @@
     .msg .cta { display: block; margin-top: .45rem; padding-top: .45rem; border-top: 1px solid #e3e3e3; text-align: center; color: #027eb5; font-weight: 600; }
     .msg.later { margin-top: .6rem; }
     .msg.later::before { content: attr(data-when); display: block; font-size: .68rem; color: #667781; margin-bottom: .2rem; }
+    /* "Try it": a dancer's chat you play yourself, with the replies the real code wrote (no AI, nothing sent anywhere) */
+    .try { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21rem); gap: 2.4rem; align-items: center; margin-top: 4rem; padding: 2.2rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+    .try h3 { font-size: 1.5rem; margin: 0 0 .5rem; color: var(--ink); }
+    .try .cap { color: var(--muted); margin: 0 0 1.2rem; }
+    .try-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1rem; }
+    .try-chips button { font: inherit; font-size: .9rem; padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--text); cursor: pointer; }
+    .try-chips button:hover { border-color: var(--red); }
+    .try-chips button.used { opacity: .5; }
+    .try-form { display: flex; gap: .5rem; }
+    .try-form input { flex: 1; min-width: 0; font: inherit; padding: .6rem .9rem; border-radius: 999px; border: 1px solid var(--line); }
+    .try-form button { font: inherit; font-weight: 700; padding: .6rem 1.1rem; border-radius: 999px; border: 0; background: var(--ink); color: #fff; cursor: pointer; }
+    .try .small { font-size: .82rem; color: var(--muted); margin: .9rem 0 0; }
+    .try .phone .screen { height: 34rem; }
+    .try .chat { overflow-y: auto; -webkit-mask-image: none; mask-image: none; scroll-behavior: smooth; }
+    .msg .qr { display: block; margin-top: .45rem; padding-top: .4rem; border-top: 1px solid #e3e3e3; text-align: center; color: #027eb5; font-weight: 600; font-size: .82rem; }
+    .msg.note { align-self: center; max-width: 92%; background: #fff4c4; font-size: .8rem; text-align: center; }
+    @media (max-width: 860px) { .try { grid-template-columns: minmax(0, 1fr); padding: 1.4rem; gap: 1.6rem; } .try-form button { padding: .6rem .9rem; } }
     .mini-page { background: #fff; border-radius: 1rem; margin: .2rem .4rem .7rem; padding: .6rem .7rem; font-size: .78rem; color: #111; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
     .mini-page b { display: block; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: #1d7a46; margin-bottom: .3rem; }
     .mini-page span { display: flex; justify-content: space-between; gap: .5rem; padding: .25rem 0; border-top: 1px solid #f0ebe8; }
@@ -652,6 +669,86 @@
       <div class="convo"><h3>Volunteers sorted</h3><p class="cap">Your door team, taxi dancers and DJs say which nights they can do. The rota is made for you, and each person is reminded before their night.</p><div class="phone mini"><div class="screen"><div class="chat-head"><span class="avatar">FM</span><span><b>Friday Milonga</b><small>automated assistant</small></span></div><div class="chat"><div class="msg bot">Hi Lou, it's the door rota for the Friday Milonga in November: Fri 6, 13, 20 and 27. Which nights can you do?<span class="t">12:00</span></div><div class="msg me">6 and 20<span class="t">12:31</span></div><div class="msg bot">Thanks Lou! Saved: Fri 6 Nov and Fri 20 Nov.<span class="t">12:31</span></div><div class="msg bot later" data-when="5 November">Reminder: you're on the door at the Friday Milonga tomorrow, Fri 6 Nov. Please arrive by 20:30. Salón Rojo, 12 High St <span class="link">Map →</span><span class="t">10:00</span></div></div></div></div></div>
       <div class="convo"><h3>Every dancer's own page</h3><p class="cap">"my page" sends a private link: their classes, the milongas they're coming to, the nights they help at, all in one list, changed with one tap.</p><div class="phone mini"><div class="screen"><div class="chat-head"><span class="avatar">JT</span><span><b>Jane's Tango</b><small>automated assistant</small></span></div><div class="chat"><div class="msg me">my page<span class="t">21:10</span></div><div class="msg bot">Your private page: please don't share this link.<span class="cta">Open your page</span><span class="t">21:10</span></div></div><div class="mini-page"><b>Coming up</b><span>Tue 13 · Beginners class<i>IN</i></span><span>Fri 16 · Friday Milonga<i>Coming</i></span><span>Sun 18 · Musicality workshop<i>IN</i></span><span>Fri 30 · Friday Milonga<i class="door">Door: you're on</i></span></div></div></div></div>
       <div class="convo"><h3>Your Monday plan</h3><p class="cap">Every Monday your assistant suggests what to do about the next two weeks. Nothing happens until you say yes.</p><div class="phone mini"><div class="screen"><div class="chat-head"><span class="avatar">JT</span><span><b>Jane's Tango</b><small>automated assistant</small></span></div><div class="chat"><div class="msg bot">Your plan for the next two weeks:<br>1. Thursday Technique has 4 of 12 places taken. Invite the 6 regulars who often come?<br>2. Studio 2 for Thu 22: free cancellation ends Friday, and 14 are booked. Keep it?<br>Reply all, none, or the numbers.<span class="t">09:00</span></div><div class="msg me">all<span class="t">09:12</span></div><div class="msg bot">Done: the 6 regulars are invited to Thursday's Technique, and Studio 2 is kept for Thu 22.<span class="t">09:12</span></div></div></div></div></div>
+    </div>
+    <div class="try" id="try-it">
+      <div>
+        <span class="eyebrow">Try it</span>
+        <h3>Be one of Jane's dancers for a minute.</h3>
+        <p class="cap">Tap a message, or type one. Every reply here was written by the real assistant for a made-up school, Jane's Tango, by fixed rules alone: no AI, the same answers your dancers would get.</p>
+        <div class="try-chips" id="try-chips"></div>
+        <form class="try-form" id="try-form" autocomplete="off"><input id="try-input" maxlength="120"><span id="try-placeholder" hidden>Type a message</span><button type="submit">Send</button></form>
+        <p id="try-start" hidden>Tap a message to start.</p>
+        <p id="try-note" hidden>This demo only knows the messages above. In the real assistant, this would go to the AI, which answers within the school's bookings.</p>
+        <p class="small">Nothing you type leaves this page. Messages this demo doesn't know would go to the AI in the real assistant, which only ever talks about the school's bookings. The example is in English.</p>
+      </div>
+      <div class="phone"><div class="screen"><div class="chat-head"><span class="avatar">JT</span><span><b>Jane's Tango</b><small>automated assistant</small></span></div><div class="chat" id="try-chat" aria-live="polite"></div></div></div>
+      <script type="application/json" id="demo-chat">{
+ "school": "Jane's Tango",
+ "teacher": "Jane",
+ "dancer": "Ana",
+ "made": "2026-12-09",
+ "chat": [
+  {
+   "say": "classes",
+   "text": "Next lessons:\n1. Thu 10 Dec, 19:00 – Technique\n2. Sat 12 Dec, 11:00 – Musicality\n3. Tue 15 Dec, 19:30 – Beginners\n4. Thu 17 Dec, 19:00 – Technique\n5. Sat 19 Dec, 11:00 – Musicality\n6. Tue 22 Dec, 19:30 – Beginners\n\nReply with the numbers you're coming to (e.g. \"1\" or \"1 2\"), or tell me in your own words.",
+   "buttons": []
+  },
+  {
+   "say": "who's coming?",
+   "text": "*Technique*, Thursday 10 December 2026, 19:00 UK time\n8 going / 16: you, Ben, Carla, Elena, Gabi, Ines, Leo",
+   "buttons": []
+  },
+  {
+   "say": "where is the class?",
+   "text": "*Technique*, Thursday 10 December 2026, 19:00 UK time\n📍 Salón Rojo, 12 High St, London N1 0QH",
+   "buttons": []
+  },
+  {
+   "say": "how much is a class?",
+   "text": "*Prices*\n\n• A single class: £12",
+   "buttons": []
+  },
+  {
+   "say": "I'll come Saturday with my partner",
+   "text": "✅ *Booked*\n\n✅ Sat 12 Dec, 11:00 – Musicality – IN +1\n\nMusicality runs every Saturday at 11:00 at Pineapple Studios, until Sat 26 Dec 2026. Shall I book you every week, every other week, or just this one? (Whichever you choose, a week you can't make, just tell me.)",
+   "buttons": [
+    "Every week",
+    "Every other week",
+    "Just this one"
+   ]
+  },
+  {
+   "say": "can't make Thursday",
+   "text": "❌ *Noted: you can't come*\n\n❌ Thu 10 Dec, 19:00 – Technique – OUT\nNote from Jane: The lift is broken this week: please use the stairs.\n\nWant to bring someone or leave a note for Jane? Just tell me.",
+   "buttons": []
+  },
+  {
+   "say": "my bookings",
+   "text": "*Your classes coming up*\n\n✅ Musicality, Saturday 12 December 2026, 11:00 UK time (+1)\n❔ Technique, Thursday 17 December 2026, 19:00 UK time · Maybe\n❔ Musicality, Saturday 19 December 2026, 11:00 UK time · Maybe\n✅ Technique, Thursday 24 December 2026, 19:00 UK time (+1)\n\nTo change one, just tell me (for example \"I can't come Thursday\").",
+   "buttons": []
+  },
+  {
+   "say": "milongas",
+   "text": "*Friday Milonga*, Fri 11 Dec, 21:00–01:00\n📍 Salón Rojo, 12 High St, London N1 0QH\n\n*Friday Milonga*, Fri 18 Dec, 21:00–01:00\n📍 Salón Rojo, 12 High St, London N1 0QH",
+   "buttons": []
+  },
+  {
+   "say": "what's on this week?",
+   "text": "*Technique*, Thursday 10 December 2026, 19:00 UK time\n*Musicality*, Saturday 12 December 2026, 11:00 UK time\n*Beginners*, Tuesday 15 December 2026, 19:30 UK time\n\nSend \"classes\" to book.",
+   "buttons": []
+  },
+  {
+   "say": "help",
+   "text": "I'm Jane's booking assistant for Jane's Tango. Here's everything you can do:\n\n*📅 Booking classes*\n• Book: \"I'm coming Thursday with my partner\", or send \"classes\" and tap\n• Change it: \"can't make Thursday after all\" (I'll offer another class if one has room)\n• \"Book me every week\" (or every other week) for a class you always go to\n• \"Put me on the waiting list\" for a full class: I'll book you in if a place opens\n• \"Who's coming on Saturday?\"\n\n*🎶 Socials and events*\n• \"Where's the milonga this Friday?\"\n\n*📍 Getting there*\n• \"How do I get to the class?\": a Google Maps route from where you are\n\n*🎟 Your page, calendar and packages*\n• \"calendar\": your classes in your phone's calendar\n\n*💬 Questions, videos and tips*\n• Practical questions (shoes, parking, prices): I answer in Jane's words\n\n*🙋 About you*\n• \"link my other number\": book from a second phone of yours too, one record\n\nFor anything else, Jane is a message away.",
+   "buttons": []
+  },
+  {
+   "say": "thanks",
+   "text": "You're welcome!",
+   "buttons": []
+  }
+ ]
+}</script>
     </div>
     <div class="everywhere">
       <div>
@@ -1220,6 +1317,65 @@
     document.getElementById("packages").scrollIntoView({ behavior: "smooth" });
   });
   window.addEventListener("load", forPersona);
+  // "Try it": plays the replies scripts/website_demo.py (Alorden repository) wrote by running the real assistant, with no
+  // AI, over a made-up school. Typed text is matched to the nearest example; nothing leaves the page.
+  (function () {
+    const data = JSON.parse(document.getElementById("demo-chat").textContent);
+    const chat = document.getElementById("try-chat"), chips = document.getElementById("try-chips");
+    const form = document.getElementById("try-form"), input = document.getElementById("try-input");
+    const note = document.getElementById("try-note").textContent;
+    input.placeholder = input.ariaLabel = document.getElementById("try-placeholder").textContent;  // translated with the page
+    const esc = t => t.replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+    const words = t => t.toLowerCase().replace(/[’']/g, "").match(/[a-z0-9]+/g) || [];
+    const now = () => new Date().toTimeString().slice(0, 5);
+    const wait = ms => new Promise(done => setTimeout(done, calm.matches ? 0 : ms));
+    let busy = false;
+    function add(cls, html) {
+      const m = document.createElement("div");
+      m.className = "msg " + cls;
+      m.innerHTML = html + (cls === "note" ? "" : '<span class="t">' + now() + "</span>");
+      chat.appendChild(m);
+      chat.scrollTop = chat.scrollHeight;
+    }
+    function nearest(text) {
+      const said = new Set(words(text));
+      let best = null, score = 0;
+      for (const ex of data.chat) {
+        const theirs = words(ex.say), same = theirs.filter(w => said.has(w)).length;
+        const s = same / Math.max(theirs.length, said.size);
+        if (s > score) { best = ex; score = s; }
+      }
+      return score >= .5 ? best : null;
+    }
+    async function send(text) {
+      if (busy || !text.trim()) return;
+      busy = true;
+      add("me", esc(text));
+      const ex = nearest(text);
+      await wait(500);
+      if (!ex) { add("note", esc(note)); busy = false; return; }
+      const typing = document.createElement("div");
+      typing.className = "typing shown";
+      typing.innerHTML = "<i></i><i></i><i></i>";
+      chat.appendChild(typing);
+      chat.scrollTop = chat.scrollHeight;
+      await wait(900);
+      typing.remove();
+      const body = esc(ex.text).replace(/\*([^*\n]+)\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
+      add("bot", body + ex.buttons.map(b => '<span class="qr">' + esc(b) + "</span>").join(""));
+      chips.querySelectorAll("button").forEach(b => { if (b.textContent === ex.say) b.classList.add("used"); });
+      busy = false;
+    }
+    add("note", esc(document.getElementById("try-start").textContent));
+    for (const ex of data.chat) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = ex.say;
+      b.addEventListener("click", () => send(ex.say));
+      chips.appendChild(b);
+    }
+    form.addEventListener("submit", e => { e.preventDefault(); send(input.value); input.value = ""; });
+  })();
 </script>
 </body>
 </html>
