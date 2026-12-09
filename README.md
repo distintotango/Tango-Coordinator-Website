@@ -15,7 +15,7 @@ The public website of Tango Coordinator, Alorden's WhatsApp assistant for tango 
 
 ## Publish on Vercel
 
-Import this repository in Vercel as a project with the framework preset **Other** and no build command: the pages are already built. Then add the domain under Settings, Domains. If the domain is not `tangocoordinator.github.io`, change `SITE` in `build_languages.py` and the `hreflang` links at the top of `index.html`, then rebuild.
+Import this repository in Vercel as a project with the framework preset **Other** and no build command: the pages are already built. Then add the domain under Settings, Domains. If the domain is not `tango-coordinator-website.vercel.app`, change `SITE` in `build_languages.py` and the `hreflang` links at the top of `index.html`, then rebuild.
 
 ## Addresses to fill in
 
