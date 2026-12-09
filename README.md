@@ -19,4 +19,4 @@ Import this repository in Vercel as a project with the framework preset **Other*
 
 ## Addresses to fill in
 
-In the last scripts of `index.html` (then rebuild): `GUIDE_NUMBER`, `GUIDE_ADDRESS`, `DEMO_NUMBER`, `DEMO_ADDRESS` (the La Ronda and demo buttons) and `ALORDEN_ADDRESS` (the "About Alorden" link in the footer). Empty values keep those buttons and links hidden.
+In the last scripts of `index.html` (then rebuild): `GUIDE_NUMBER`, `GUIDE_ADDRESS` (the La Ronda buttons), `DEMO_ON` and `ASK_NUMBER` (the demo is by invitation: its buttons ask for one on that number) and `ALORDEN_ADDRESS` (the "About Alorden" link in the footer). Empty values keep those buttons and links hidden.

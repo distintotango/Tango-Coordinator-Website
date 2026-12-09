@@ -404,7 +404,6 @@
  "For teachers and organisers": "Pour les professeurs et organisateurs",
  "For maestros": "Pour les maestros",
  "Your classes appear in each city's guide while you're there, so local dancers know you're coming.": "Vos cours apparaissent dans le guide de chaque ville pendant que vous y êtes, pour que les danseurs locaux sachent que vous arrivez.",
- "Try the demo on WhatsApp": "Essayez la démo sur WhatsApp",
  "<b>For you</b>Send a photo, spreadsheet or link of your timetable, or one message (\"Technique every Thursday at 7 until December\"), and the term is set up after your yes. For private lessons, say once when you're free.": "<b>Pour vous</b>Envoyez une photo, un tableur ou un lien de votre planning, ou un seul message (« Technique tous les jeudis à 19 h jusqu'en décembre »), et le trimestre est prêt après votre oui. Pour les cours particuliers, dites une fois quand vous êtes libre.",
  "Your term set up from a photo, spreadsheet or web page": "Votre trimestre créé à partir d'une photo, d'un tableur ou d'une page web",
  "<em>For you:</em> Send the timetable you already have, check the classes and say yes.": "<em>Pour vous :</em> Envoyez le planning que vous avez déjà, vérifiez les cours et dites oui.",
@@ -869,8 +868,6 @@
  "Open my dancer profile": "Ouvrir mon profil de danseur",
  "Scan a QR code": "Scanner un code QR",
  "Teachers and organisers: try it": "Professeurs et organisateurs : essayez",
- "Message a made-up school as a dancer, then send \"teacher\" and run it yourself for two hours. Nothing you do reaches anyone else.": "Écrivez à une école fictive en tant que danseur, puis envoyez « teacher » et gérez-la vous-même pendant deux heures. Rien de ce que vous faites n'atteint qui que ce soit.",
- "Try the demo": "Essayer la démo",
  "On request: an emoji on each message while it works on the answer (💃 for a milonga question)": "Sur demande : un emoji sur chaque message pendant qu'il prépare la réponse (💃 pour une question sur la milonga)",
  "Ask \"what can you do?\" any time: it lists what's switched on for you, with things to try": "Demandez « que peux-tu faire ? » quand vous voulez : il liste ce qui est activé pour vous, avec des exemples à essayer",
  "Dancers who can't come are offered another class with room: one reply to switch": "Ceux qui ne peuvent pas venir se voient proposer un autre cours avec des places : une réponse pour changer",
@@ -1100,6 +1097,9 @@
  "Send": "Envoyer",
  "Type a message": "Écrivez un message",
  "This demo only knows the messages above. In the real assistant, this would go to the AI, which answers within the school's bookings.": "Cette démo ne connaît que les messages ci-dessus. Dans le vrai assistant, ceci irait à l'IA, qui répond dans le cadre des réservations de l'école.",
- "Nothing you type leaves this page. Messages this demo doesn't know would go to the AI in the real assistant, which only ever talks about the school's bookings. The example is in English.": "Rien de ce que vous écrivez ne quitte cette page. Les messages que cette démo ne connaît pas iraient à l'IA dans le vrai assistant, qui ne parle que des réservations de l'école. L'exemple est en anglais.",
- "Tap a message to start.": "Touchez un message pour commencer."
+ "Tap a message to start.": "Touchez un message pour commencer.",
+ "Message a made-up school as a dancer, then send \"teacher\" and run it yourself for two hours. Nothing you do reaches anyone else. It's by invitation: ask us, and we'll send you yours.": "Écrivez à une école fictive en tant que danseur, puis envoyez « teacher » et gérez-la vous-même pendant deux heures. Rien de ce que vous faites n'atteint qui que ce soit. C'est sur invitation : demandez-la-nous et nous vous enverrons la vôtre.",
+ "Nothing you type leaves this page. Messages this demo doesn't know would go to the AI in the real assistant, which only ever talks about the school's bookings. The example is in English. To try the whole assistant, with the AI and the teacher's side, <a href=\"#contact\">ask us for an invitation</a>.": "Rien de ce que vous écrivez ne quitte cette page. Les messages que cette démo ne connaît pas iraient à l'IA dans le vrai assistant, qui ne parle que des réservations de l'école. L'exemple est en anglais. Pour essayer l'assistant complet, avec l'IA et le côté professeur, <a href=\"#contact\">demandez-nous une invitation</a>.",
+ "Ask to try the demo": "Demandez à essayer la démo",
+ "Ask for an invitation": "Demandez une invitation"
 }
