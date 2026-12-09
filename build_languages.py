@@ -12,7 +12,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 HERE = Path(__file__).parent
-SITE = "https://tangocoordinator.github.io/"
+SITE = "https://tango-coordinator-website.vercel.app/"
 LANGS = ["es", "pt", "it", "fr"]
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 SKIP_TAGS = {"script", "style", "svg", "output", "head"}

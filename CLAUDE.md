@@ -15,6 +15,8 @@ question is about what the product does, because this page must describe it trut
 - `es/`, `pt/`, `it/`, `fr/`: written by `build_languages.py` from `i18n/<code>.json`. Never edit them by hand.
 - `brand/`: logo files. `README.md`: publishing and the addresses to fill in.
 - Hosted on Vercel from `main` (framework preset Other, no build command). The owner deploys; nothing here deploys.
+  Its address is https://tango-coordinator-website.vercel.app/ (owner, 9 Dec 2026): `SITE` in `build_languages.py`, the
+  `hreflang` links in `index.html`, and the links from the Alorden and La Ronda sites all use it.
 
 There is a second, older local clone of this same repository on some machines (`Tango-Coordinator-Website`, the
 GitHub name with capitals). Work in the up-to-date one; check `git log` against `origin/main` before editing.
@@ -39,7 +41,8 @@ change all three in the same round.
 These follow decisions in the Alorden repository. Check its change log before changing anything about price,
 Meta, or what the product does.
 
-- **Price.** A fixed monthly subscription, the same every month (owner, 6 Dec 2026). The page names no plans
+- **Price.** A fixed monthly subscription, the same every month (owner, 6 Dec 2026), set by the size of the school
+  (owner, 9 Dec 2026). The page names no plans
   (no Essentials, Pro or add-ons), no WhatsApp per-message prices and no price figures unless the owner gives them.
   Every customer gets the whole package. The AI has a fair-use limit and customers are told about it.
 - **WhatsApp and Meta.** The customer pays Meta directly with their own card, no mark-up. Meta may ask to verify
