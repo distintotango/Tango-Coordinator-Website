@@ -1066,7 +1066,7 @@
       <details><summary>Os dados dos meus alunos estão seguros?</summary><p>Guardamos o mínimo: nomes (o sobrenome só para você; os outros dançarinos veem "Ana P."), números de WhatsApp e reservas. As mensagens são apagadas após 7 dias. Sem anúncios, sem rastreamento, nunca vendidos. Veja <a href="#privacy">Privacidade</a>.</p></details>
       <details><summary>Quanto custa?</summary><p>Todo mundo recebe o pacote completo, então não há planos para escolher. Você paga uma assinatura fixa, a mesma todo mês, conforme o tamanho da sua escola, não conforme os recursos que você tem. Entre em contato para um orçamento.</p></details>
       <details><summary>Minhas aulas podem aparecer no meu próprio site?</summary><p>Sim. Conecte seu site uma vez e escolha o que ele mostra: suas aulas, seus horários para particulares, eventos, preços, cursos e mais. Cada coisa aparece no design do seu site e muda assim que você avisa o seu assistente. Os visitantes podem pedir uma aula particular ou em grupo pelo seu site, e o pedido chega no seu app. Nada privado aparece ali. Se você não tem site, podemos fazer um.</p></details>
-      <details><summary>Quem está por trás do Tango Coordinator?</summary><p>A Alorden. O Tango Coordinator é o assistente da Alorden para o tango; o mesmo software faz funcionar assistentes para outras danças, para lojas e para negócios que trabalham com horários marcados, cada um com as suas próprias palavras.</p></details>
+      <details><summary>Quem está por trás do Tango Coordinator?</summary><p>A Alordem. O Tango Coordinator é o assistente da Alordem para o tango; o mesmo software faz funcionar assistentes para outras danças, para lojas e para negócios que trabalham com horários marcados, cada um com as suas próprias palavras.</p></details>
       <details><summary>Custa mais quando muita gente escreve?</summary><p>A IA que lê as mensagens faz parte do nosso preço, não importa quantas sejam. As tarifas do próprio WhatsApp para algumas mensagens são cobradas pelo WhatsApp na sua própria conta e mantidas abaixo do limite mensal que você escolher; pergunte-nos as tarifas atuais.</p></details>
       <details><summary>Há outros custos?</summary><p>Apenas as tarifas do próprio WhatsApp, cobradas na sua própria conta como uma conta de telefone, por isso ficam fora do preço do nosso serviço. Dependem do tipo e do número de mensagens e do seu país: pergunte-nos as tarifas atuais. Você define um limite mensal para que nunca saia do controle, e a sua página de uso mostra o que foi enviado.</p></details>
     </div>
@@ -1148,14 +1148,14 @@
       <li>as mensagens recentes, para o assistente acompanhar a conversa.</li>
     </ol>
     <p>Se você pedir lembretes e novidades, guardamos seu número e primeiro nome para enviá-los, até você responder STOP. As mensagens são apagadas depois de 7 dias, e as reservas 90 dias depois da aula. Um backup semanal das reservas é guardado por até um mês. As páginas de presença mostram só primeiros nomes, nunca números de telefone. Não vendemos dados, não mostramos anúncios nem usamos rastreamento. Mensagens e reservas são processadas pelos nossos fornecedores só para prestar o serviço: Meta (WhatsApp), Twilio (WhatsApp, durante os testes), Anthropic (a IA que lê as mensagens), Render (hospedagem, UE) e Neon (banco de dados). Cada escola é responsável pelos dados dos seus alunos; nós os processamos em nome dela. Quando uma escola os liga, os e-mails de acesso são enviados pela Resend, e os pagamentos online são feitos na própria página da Stripe, na conta Stripe da escola: os dados do cartão nunca chegam até nós. O site de uma escola só lê a sua agenda pública e nunca guarda dados de ninguém.</p>
-    <p>O Tango Coordinator é operado pela Alorden (Nicholas Wild, com o nome comercial Alorden), Londres, Reino Unido.</p>
+    <p>O Tango Coordinator é operado pela Alordem (Nicholas Wild, com o nome comercial Alordem), Londres, Reino Unido.</p>
     <p>Para ver ou apagar seus dados, escreva para <a href="mailto:nick.wild3@gmail.com">nick.wild3@gmail.com</a>.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Alorden · Tango Coordinator é um produto da Alorden<span class="alorden-link" hidden> · <a href="#">Sobre a Alorden</a></span> · Londres, Reino Unido</span>
+    <span>© 2026 Alordem · Tango Coordinator é um produto da Alordem<span class="alorden-link" hidden> · <a href="#">Sobre a Alordem</a></span> · Londres, Reino Unido</span>
     <span><a href="mailto:nick.wild3@gmail.com">nick.wild3@gmail.com</a> · <a href="#privacy">Privacidade</a></span>
   </div>
 </footer>
@@ -1163,10 +1163,10 @@
 <script>
   // Start on WhatsApp: the numbers without + or spaces (e.g. "447700900000") and the web address of the guide's own
   // copy (its /start page shows a QR code). Empty = that card and button stay hidden. The demo is by invitation
-  // (9 Dec 2026, the owner: the AI is Alorden's cost): once DEMO_ON is true its buttons ask for an invitation on
+  // (9 Dec 2026, the owner: the AI is Alordem's cost): once DEMO_ON is true its buttons ask for an invitation on
   // ASK_NUMBER, the number in "Message us on WhatsApp"; the invitation itself, with the demo's number, comes from the HQ.
   const GUIDE_NUMBER = "", GUIDE_ADDRESS = "", DEMO_ON = false, ASK_NUMBER = "447905188650";
-  // Alorden's own website (e.g. "https://alorden.com"). Empty = the footer link stays hidden.
+  // Alordem's own website (e.g. "https://alordem.com"). Empty = the footer link stays hidden.
   const ALORDEN_ADDRESS = "https://alorden-website.vercel.app/";
   if (ALORDEN_ADDRESS) document.querySelectorAll(".alorden-link").forEach(s => { s.querySelector("a").href = ALORDEN_ADDRESS; s.hidden = false; });
   const chat = (number, text) => "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
@@ -1361,7 +1361,7 @@
     document.getElementById("packages").scrollIntoView({ behavior: "smooth" });
   });
   window.addEventListener("load", forPersona);
-  // "Try it": plays the replies scripts/website_demo.py (Alorden repository) wrote by running the real assistant, with no
+  // "Try it": plays the replies scripts/website_demo.py (Alordem repository) wrote by running the real assistant, with no
   // AI, over a made-up school. Typed text is matched to the nearest example; nothing leaves the page.
   (function () {
     const data = JSON.parse(document.getElementById("demo-chat").textContent);

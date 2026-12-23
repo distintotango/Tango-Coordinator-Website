@@ -1,6 +1,6 @@
 # Tango Coordinator website
 
-The public website of Tango Coordinator, Alorden's WhatsApp assistant for tango teachers, organisers, maestros and shops.
+The public website of Tango Coordinator, Alordem's WhatsApp assistant for tango teachers, organisers, maestros and shops.
 
 - `index.html`: the English page (the source).
 - `es/`, `pt/`, `it/`, `fr/`: the same page in Spanish, Portuguese, Italian and French, written by `build_languages.py` from `i18n/<code>.json`. Do not edit them by hand.
@@ -19,4 +19,4 @@ Import this repository in Vercel as a project with the framework preset **Other*
 
 ## Addresses to fill in
 
-In the last scripts of `index.html` (then rebuild): `GUIDE_NUMBER`, `GUIDE_ADDRESS` (the La Ronda buttons), `DEMO_ON` and `ASK_NUMBER` (the demo is by invitation: its buttons ask for one on that number) and `ALORDEN_ADDRESS` (the "About Alorden" link in the footer). Empty values keep those buttons and links hidden.
+In the last scripts of `index.html` (then rebuild): `GUIDE_NUMBER`, `GUIDE_ADDRESS` (the La Ronda buttons), `DEMO_ON` and `ASK_NUMBER` (the demo is by invitation: its buttons ask for one on that number) and `ALORDEN_ADDRESS` (the "About Alordem" link in the footer). Empty values keep those buttons and links hidden.

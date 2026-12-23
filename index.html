@@ -1066,7 +1066,7 @@
       <details><summary>Is my students' data safe?</summary><p>We keep the minimum: names (the surname is for you only; other dancers see "Ana P."), WhatsApp numbers and bookings. Messages are deleted after 7 days. No adverts, no tracking, never sold. See <a href="#privacy">Privacy</a>.</p></details>
       <details><summary>How much does it cost?</summary><p>Everyone gets the whole package, so there are no plans to choose between. You pay a set subscription, the same every month, according to the size of your school, not which features you have. Get in touch for a quote.</p></details>
       <details><summary>Can my classes appear on my own website?</summary><p>Yes. Connect your website once, then choose what it shows: your classes, private lesson times, events, prices, courses and more. Each appears in your website's own design and changes the moment you tell your assistant. Visitors can ask for a private or group lesson from your website, and the request arrives in your app. Nothing private ever appears there. If you have no website, we can build you one.</p></details>
-      <details><summary>Who is behind Tango Coordinator?</summary><p>Alorden. Tango Coordinator is Alorden's assistant for tango; the same software runs assistants for other dances, for shops and for businesses that take appointments, each in its own words.</p></details>
+      <details><summary>Who is behind Tango Coordinator?</summary><p>Alordem. Tango Coordinator is Alordem's assistant for tango; the same software runs assistants for other dances, for shops and for businesses that take appointments, each in its own words.</p></details>
       <details><summary>Does it cost more when lots of people message it?</summary><p>The AI that reads the messages is part of our price, however many there are. WhatsApp's own charges for some messages are billed by WhatsApp to your own account and kept under the monthly cap you choose; ask us for the current rates.</p></details>
       <details><summary>Are there any other costs?</summary><p>Only WhatsApp's own charges, which it bills to your own account like a phone bill, so they sit outside the price of our service. They depend on the kind and number of messages and on your country: ask us for the current rates. You set a monthly cap so it can never run away, and your usage page shows what was sent.</p></details>
     </div>
@@ -1148,14 +1148,14 @@
       <li>recent messages, so the assistant can follow the conversation.</li>
     </ol>
     <p>If you ask for reminders and updates, we keep your number and first name so we can send them, until you reply STOP. Messages are deleted after 7 days, and bookings 90 days after the lesson. A weekly backup of bookings is kept for up to a month. Attendance pages show first names only, never phone numbers. We do not sell data, show adverts or use tracking. Messages and bookings are processed by our service providers only to provide the service: Meta (WhatsApp), Twilio (WhatsApp, during testing), Anthropic (the AI that reads the messages), Render (hosting, EU) and Neon (database). Each school is responsible for its own students' data; we process it on the school's behalf. Where a school switches them on, sign-in emails are sent through Resend, and online payments are made on Stripe's own page into the school's own Stripe account: card details never reach us. A school's website only reads its public timetable and never holds anyone's details.</p>
-    <p>Tango Coordinator is run by Alorden (Nicholas Wild, trading as Alorden), London, United Kingdom.</p>
+    <p>Tango Coordinator is run by Alordem (Nicholas Wild, trading as Alordem), London, United Kingdom.</p>
     <p>To see or delete your data, email <a href="mailto:nick.wild3@gmail.com">nick.wild3@gmail.com</a>.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Alorden · Tango Coordinator is an Alorden product<span class="alorden-link" hidden> · <a href="#">About Alorden</a></span> · London, United Kingdom</span>
+    <span>© 2026 Alordem · Tango Coordinator is an Alordem product<span class="alorden-link" hidden> · <a href="#">About Alordem</a></span> · London, United Kingdom</span>
     <span><a href="mailto:nick.wild3@gmail.com">nick.wild3@gmail.com</a> · <a href="#privacy">Privacy</a></span>
   </div>
 </footer>
@@ -1163,10 +1163,10 @@
 <script>
   // Start on WhatsApp: the numbers without + or spaces (e.g. "447700900000") and the web address of the guide's own
   // copy (its /start page shows a QR code). Empty = that card and button stay hidden. The demo is by invitation
-  // (9 Dec 2026, the owner: the AI is Alorden's cost): once DEMO_ON is true its buttons ask for an invitation on
+  // (9 Dec 2026, the owner: the AI is Alordem's cost): once DEMO_ON is true its buttons ask for an invitation on
   // ASK_NUMBER, the number in "Message us on WhatsApp"; the invitation itself, with the demo's number, comes from the HQ.
   const GUIDE_NUMBER = "", GUIDE_ADDRESS = "", DEMO_ON = false, ASK_NUMBER = "447905188650";
-  // Alorden's own website (e.g. "https://alorden.com"). Empty = the footer link stays hidden.
+  // Alordem's own website (e.g. "https://alordem.com"). Empty = the footer link stays hidden.
   const ALORDEN_ADDRESS = "https://alorden-website.vercel.app/";
   if (ALORDEN_ADDRESS) document.querySelectorAll(".alorden-link").forEach(s => { s.querySelector("a").href = ALORDEN_ADDRESS; s.hidden = false; });
   const chat = (number, text) => "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
@@ -1361,7 +1361,7 @@
     document.getElementById("packages").scrollIntoView({ behavior: "smooth" });
   });
   window.addEventListener("load", forPersona);
-  // "Try it": plays the replies scripts/website_demo.py (Alorden repository) wrote by running the real assistant, with no
+  // "Try it": plays the replies scripts/website_demo.py (Alordem repository) wrote by running the real assistant, with no
   // AI, over a made-up school. Typed text is matched to the nearest example; nothing leaves the page.
   (function () {
     const data = JSON.parse(document.getElementById("demo-chat").textContent);
