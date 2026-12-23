@@ -1,11 +1,15 @@
 # Tango Coordinator website
 
-Read this first in every new chat. The owner is Nick (Nicholas Wild, trading as Alorden, London). Written 9 Dec 2026;
+Read this first in every new chat. The owner is Nick (Nicholas Wild, trading as Alordem, London). Written 9 Dec 2026;
 update it when something here stops being true.
+
+**Name (owner, 23 Dec 2026):** the parent company is **Alordem**, renamed from Alorden because alorden.com was taken.
+The old spelling stays only in technical names: the `alorden` repositories, `alorden-website.vercel.app`,
+`alorden.onrender.com` and code names such as `ALORDEN_ADDRESS`. Change those only when the owner has the new domain.
 
 ## What this is
 
-The public marketing website of Tango Coordinator: Alorden's WhatsApp assistant (and app) for tango teachers,
+The public marketing website of Tango Coordinator: Alordem's WhatsApp assistant (and app) for tango teachers,
 organisers, maestros and shops. One static page, no framework, no build step on the host. It sells the product; it
 never runs it. The product itself (the assistant, the teacher's and dancers' apps, the HQ) is the
 `tangocoordinator/alorden` repository; read its CLAUDE.md and `docs/reference/5-change-log.md` (newest last) when a
@@ -16,29 +20,29 @@ question is about what the product does, because this page must describe it trut
 - `brand/`: logo files. `README.md`: publishing and the addresses to fill in.
 - Hosted on Vercel from `main` (framework preset Other, no build command). The owner deploys; nothing here deploys.
   Its address is https://tango-coordinator-website.vercel.app/ (owner, 9 Dec 2026): `SITE` in `build_languages.py`, the
-  `hreflang` links in `index.html`, and the links from the Alorden and La Ronda sites all use it.
+  `hreflang` links in `index.html`, and the links from the Alordem and La Ronda sites all use it.
 
 There is a second, older local clone of this same repository on some machines (`Tango-Coordinator-Website`, the
 GitHub name with capitals). Work in the up-to-date one; check `git log` against `origin/main` before editing.
 
 ## The three sites, kept in step
 
-Tango Coordinator (this repository), La Ronda (`distintotango/la-ronda-website`) and Alorden
+Tango Coordinator (this repository), La Ronda (`distintotango/la-ronda-website`) and Alordem
 (`distintotango/alorden-website`) look and behave alike: the same five languages, the flag menu at the top right, the
 same footer facts. When a shared fact changes (a name, the company line, the privacy promise, the language menu),
 change all three in the same round.
 
-- Names (owner, 20 Nov 2026): **Alorden** is the parent company; **Tango Coordinator** is its dance product (Salsa
-  Coordinator and so on for other dances); **La Ronda** is the free WhatsApp city guide, a customer of Alorden, run by
-  Tango Coordinator. "Alupia" is not a name any more. The footer says Tango Coordinator is an Alorden product, and
-  links to the Alorden website.
+- Names (owner, 20 Nov 2026): **Alordem** is the parent company; **Tango Coordinator** is its dance product (Salsa
+  Coordinator and so on for other dances); **La Ronda** is the free WhatsApp city guide, a customer of Alordem, run by
+  Tango Coordinator. "Alupia" is not a name any more. The footer says Tango Coordinator is an Alordem product, and
+  links to the Alordem website.
 - La Ronda: this site links to its own site ("More about La Ronda"). La Ronda launches only once Tango Coordinator
   has five paying customers (owner, 8 Dec 2026); until then its website stays up but nothing here may promise it is
   live in a city.
 
 ## What the page may and may not say
 
-These follow decisions in the Alorden repository. Check its change log before changing anything about price,
+These follow decisions in the Alordem repository. Check its change log before changing anything about price,
 Meta, or what the product does.
 
 - **Price.** A fixed monthly subscription, the same every month (owner, 6 Dec 2026), set by the size of the school
@@ -46,12 +50,12 @@ Meta, or what the product does.
   (no Essentials, Pro or add-ons), no WhatsApp per-message prices and no price figures unless the owner gives them.
   Every customer gets the whole package. The AI has a fair-use limit and customers are told about it.
 - **WhatsApp and Meta.** The customer pays Meta directly with their own card, no mark-up. Meta may ask to verify
-  the business. Never say Alorden or Tango Coordinator is a Meta "Tech Provider" or "Business Partner" until the
+  the business. Never say Alordem or Tango Coordinator is a Meta "Tech Provider" or "Business Partner" until the
   owner says Meta has approved it. Never claim an official relationship with Meta or WhatsApp.
 - **Websites.** A school's own website can show its classes, events, prices and so on as live feeds in its own design;
   booking and paying open the school's own app in a new tab. Tango Coordinator does not host schools' public sites.
 - **The assistant** only handles the school's bookings and the things the product really does; it never teaches
-  technique (that is the teacher's). Do not describe features that are not built; when unsure, check the Alorden repo.
+  technique (that is the teacher's). Do not describe features that are not built; when unsure, check the Alordem repo.
 - **Privacy.** Nothing from Google, no cookies, no analytics, no outside fonts or scripts. Keep it that way: a new
   external request needs the owner's yes.
 - Examples use made-up names only (Jane's Tango, Friday Milonga); never real dancers or real numbers. The sales
@@ -80,7 +84,7 @@ Meta, or what the product does.
 
 ## How to work with the owner
 
-The same as the Alorden repository: UK English, no em dashes, direct and honest; say what was checked and what was
+The same as the Alordem repository: UK English, no em dashes, direct and honest; say what was checked and what was
 not (a real phone, the live Vercel address). Act on clear requests; ask only about decisions that are the owner's
 (prices, what customers are promised, anything said about Meta). At the end of a round: commit, push the working
 branch, open a pull request and merge it, then report item by item. Never commit secrets (there should be none here).
