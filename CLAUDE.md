@@ -4,8 +4,12 @@ Read this first in every new chat. The owner is Nick (Nicholas Wild, trading as 
 update it when something here stops being true.
 
 **Name (owner, 23 Dec 2026):** the parent company is **Alordem**, renamed from Alorden because alorden.com was taken.
-The old spelling stays only in technical names: the `alorden` repositories, `alorden-website.vercel.app`,
-`alorden.onrender.com` and code names such as `ALORDEN_ADDRESS`. Change those only when the owner has the new domain.
+The old spelling stays only in technical names: the `alorden` repositories and Render services, and code names such as
+`ALORDEN_ADDRESS`.
+
+**Addresses (owner, 23 Dec 2026): alordem.com, never .vercel.app or .onrender.com.** alordem.com (Alordem),
+tango.alordem.com (Tango Coordinator), laronda.alordem.com (La Ronda), hq.alordem.com and server.alordem.com. The old
+Vercel address sends visitors on (`redirects` in `vercel.json`).
 
 ## What this is
 
@@ -21,7 +25,7 @@ question is about what the product does, because this page must describe it trut
   only: a new outside host must be added to the right line, or the browser blocks it.
 - `brand/`: logo files. `README.md`: publishing and the addresses to fill in.
 - Hosted on Vercel from `main` (framework preset Other, no build command). The owner deploys; nothing here deploys.
-  Its address is https://tango-coordinator-website.vercel.app/ (owner, 9 Dec 2026): `SITE` in `build_languages.py`, the
+  Its address is https://tango.alordem.com/ (owner, 23 Dec 2026): `SITE` in `build_languages.py`, the
   `hreflang` links in `index.html`, and the links from the Alordem and La Ronda sites all use it.
 
 There is a second, older local clone of this same repository on some machines (`Tango-Coordinator-Website`, the
