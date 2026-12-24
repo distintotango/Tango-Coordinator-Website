@@ -7,8 +7,8 @@ update it when something here stops being true.
 The old spelling stays only in technical names: the `alorden` repositories and Render services, and code names such as
 `ALORDEN_ADDRESS`.
 
-**Addresses (owner, 23 Dec 2026): alordem.com, never .vercel.app or .onrender.com.** alordem.com (Alordem),
-tangocoordinator.com (Tango Coordinator), laronda.alordem.com (La Ronda), hq.alordem.com and server.alordem.com. The old
+**Addresses (owner, 23 Dec 2026; La Ronda under Tango Coordinator since 24 Dec 2026): alordem.com, never .vercel.app or .onrender.com.** alordem.com (Alordem),
+tangocoordinator.com (Tango Coordinator), laronda.tangocoordinator.com (La Ronda), hq.alordem.com and server.alordem.com. The old
 Vercel address sends visitors on (`redirects` in `vercel.json`).
 
 ## What this is
