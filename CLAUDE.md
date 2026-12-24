@@ -21,6 +21,8 @@ question is about what the product does, because this page must describe it trut
 
 - `index.html`: the English page, the only source. Everything (styles, scripts, the demo chats) is inside it.
 - `es/`, `pt/`, `it/`, `fr/`: written by `build_languages.py` from `i18n/<code>.json`. Never edit them by hand.
+- `.vercelignore`: files kept off the public site (24 Dec 2026). A new internal note, script or folder must be added to it, or
+  anyone can open it at the site's address.
 - `vercel.json`: the security headers Vercel sends (23 Dec 2026). Its Content-Security-Policy allows this site's own files
   only: a new outside host must be added to the right line, or the browser blocks it.
 - `brand/`: logo files. `README.md`: publishing and the addresses to fill in.

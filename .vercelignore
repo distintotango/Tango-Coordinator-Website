@@ -1,0 +1,7 @@
+# Files Vercel must not publish: notes and tools for whoever works on this site, not for visitors.
+/CLAUDE.md
+/README.md
+/build_languages.py
+/i18n
+/__pycache__
+/.gitignore
