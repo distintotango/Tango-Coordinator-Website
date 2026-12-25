@@ -21,6 +21,12 @@ question is about what the product does, because this page must describe it trut
 
 - `index.html`: the English page, the only source. Everything (styles, scripts, the demo chats) is inside it.
 - `es/`, `pt/`, `it/`, `fr/`: written by `build_languages.py` from `i18n/<code>.json`. Never edit them by hand.
+- `build_pages.py` and `pages/` (25 Dec 2026, run by `build_languages.py`): the links page (`links/`, which the QR code opens), the
+  guides for dance teachers (`guides/`), the preview shown when a link is shared, `sitemap.xml` and `robots.txt`. Words
+  in `pages/<code>.md`, all five languages; links in `pages/site.json`. Never edit `links/`, `guides/` or the
+  `<!-- preview -->` tags by hand. A guide says only what the product does. The same script is on the three sites.
+- `brand/qr/`: the QR code, which opens `/links`. That address is printed: never move or remove the page.
+- Instagram: @tangocoordinator (owner, 25 Dec 2026); Alordem's is @alordem.ai.
 - `.vercelignore`: files kept off the public site (24 Dec 2026). A new internal note, script or folder must be added to it, or
   anyone can open it at the site's address.
 - `vercel.json`: the security headers Vercel sends (23 Dec 2026). Its Content-Security-Policy allows this site's own files

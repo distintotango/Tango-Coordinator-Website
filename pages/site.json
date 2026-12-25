@@ -1,0 +1,13 @@
+{
+ "site": "https://tangocoordinator.com/",
+ "name": "Tango Coordinator",
+ "pages": ["index.html"],
+ "whatsapp": "447905188650",
+ "links": [
+  {"word": "site", "to": "/", "small": "tangocoordinator.com"},
+  {"word": "whatsapp", "to": "whatsapp"},
+  {"word": "instagram", "to": "https://www.instagram.com/tangocoordinator/", "small": "@tangocoordinator"},
+  {"word": "guides", "to": "/guides/"},
+  {"word": "parent", "to": "https://alordem.com/", "small": "alordem.com"}
+ ]
+}
