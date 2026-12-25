@@ -20,3 +20,7 @@ Import this repository in Vercel as a project with the framework preset **Other*
 ## Addresses to fill in
 
 In the last scripts of `index.html` (then rebuild): `GUIDE_NUMBER`, `GUIDE_ADDRESS` (the La Ronda buttons), `DEMO_ON` and `ASK_NUMBER` (the demo is by invitation: its buttons ask for one on that number) and `ALORDEN_ADDRESS` (the "About Alordem" link in the footer). Empty values keep those buttons and links hidden.
+
+## Links page, previews and sitemap (25 Dec 2026)
+
+`python3 build_languages.py` also runs `build_pages.py`, which writes them from `pages/`. See CLAUDE.md.

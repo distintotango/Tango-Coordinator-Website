@@ -17,7 +17,7 @@ LANGS = ["es", "pt", "it", "fr"]
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 SKIP_TAGS = {"script", "style", "svg", "output", "head"}
 SKIP_CLASSES = {"langs", "lang-menu", "logo"}
-KEEP_ENGLISH = {"MT", "Jane's Tango", "feedback", "nick.wild3@gmail.com", "Friday Milonga", "FM", "TC", "Tango Coordinator"}  # names, the word students type, the address
+KEEP_ENGLISH = {"Instagram", "MT", "Jane's Tango", "feedback", "nick.wild3@gmail.com", "Friday Milonga", "FM", "TC", "Tango Coordinator"}  # names, the word students type, the address
 
 
 def key(html: str) -> str:
@@ -118,3 +118,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    import build_pages  # the links page, the guides, link previews and the sitemap (25 Dec 2026)
+    build_pages.main()

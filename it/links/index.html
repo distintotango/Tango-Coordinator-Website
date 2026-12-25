@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tango Coordinator</title>
+  <link rel="alternate" hreflang="en" href="https://tangocoordinator.com/links/">
+  <link rel="alternate" hreflang="x-default" href="https://tangocoordinator.com/links/">
+  <link rel="alternate" hreflang="es" href="https://tangocoordinator.com/es/links/">
+  <link rel="alternate" hreflang="pt" href="https://tangocoordinator.com/pt/links/">
+  <link rel="alternate" hreflang="it" href="https://tangocoordinator.com/it/links/">
+  <link rel="alternate" hreflang="fr" href="https://tangocoordinator.com/fr/links/">
+  <meta name="description" content="Un assistente WhatsApp e un&#x27;app per insegnanti e organizzatori di danza.">
+  <!-- preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tango Coordinator">
+  <meta property="og:title" content="Tango Coordinator">
+  <meta property="og:description" content="Un assistente WhatsApp e un&#x27;app per insegnanti e organizzatori di danza.">
+  <meta property="og:url" content="https://tangocoordinator.com/it/links/">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:image" content="https://tangocoordinator.com/brand/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tango Coordinator">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /preview -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/brand/icon.svg">
+  <link rel="stylesheet" href="/brand/pages.css">
+</head>
+<body>
+<main class="links">
+  <img src="/brand/icon.svg" width="84" height="84" alt="">
+  <h1>Tango Coordinator</h1>
+  <p class="lead">Un assistente WhatsApp e un'app per insegnanti e organizzatori di danza.</p>
+  <a class="link first" href="/it/">Guarda come funziona<small>tangocoordinator.com</small></a>
+  <a class="link" href="https://wa.me/447905188650?text=Ciao%21%20Vorrei%20saperne%20di%20pi%C3%B9%20su%20Tango%20Coordinator">Scrivici su WhatsApp</a>
+  <a class="link" href="https://www.instagram.com/tangocoordinator/">Instagram<small>@tangocoordinator</small></a>
+  <a class="link" href="/it/guides/">Guide per insegnanti di danza</a>
+  <a class="link" href="https://alordem.com/">Di Alordem<small>alordem.com</small></a>
+</main>
+<footer><p class="langs"><a href="/links/" lang="en" data-lang="en">English</a> · <a href="/es/links/" lang="es" data-lang="es">Español</a> · <a href="/pt/links/" lang="pt" data-lang="pt">Português</a> · <b lang="it">Italiano</b> · <a href="/fr/links/" lang="fr" data-lang="fr">Français</a></p><p>© 2026 Alordem</p></footer>
+<script>
+  document.querySelectorAll("[data-lang]").forEach(a => a.addEventListener("click", () => {
+    try { localStorage.setItem("lang", a.dataset.lang); } catch (e) {}
+  }));
+</script><script>
+  (function () {
+    if (document.documentElement.lang !== "en") return;
+    let kept = null;
+    try { kept = localStorage.getItem("lang"); } catch (e) {}
+    const want = kept || (navigator.languages || [navigator.language || ""]).map(l => l.slice(0, 2).toLowerCase())
+      .find(l => ["en", "es", "pt", "it", "fr"].includes(l));
+    if (want && want !== "en" && ["es", "pt", "it", "fr"].includes(want)) location.replace("/" + want + "/links/");
+  })();
+</script>
+</body>
+</html>
