@@ -74,3 +74,69 @@ Bastan dos líneas: fue un gusto tenerte, la próxima clase es el jueves, ¿te a
 # Ofrece el siguiente paso, no todo
 Propón una clase de su nivel. El bono puede esperar a la segunda o tercera visita, cuando ya sepan que les gusta.
 @ Puedes poner un precio para la primera clase. Tu app te enseña después quién vino por primera vez y no ha vuelto a reservar, con un mensaje breve listo para que lo cambies y lo envíes desde tu WhatsApp. No se envía nada sin ti.
+
+= private-dance-lessons
+title: Cómo organizar clases particulares de baile sin mensajes interminables
+description: Cómo ofrecer clases particulares de baile con menos idas y venidas: horas fijas, un precio claro, un solo sitio donde pedirlas y una regla para los cambios.
+«¿Cuándo puedes?» «¿Y el martes?» «Lo siento, se acaba de ocupar». A veces se tarda más en concertar una clase particular que en darla. Casi todo eso desaparece si decides unas pocas cosas una sola vez.
+# Ofrece horas, no toda tu agenda
+Elige las horas en las que quieres dar clases particulares y ofrece solo esas. Para un alumno es más fácil escoger entre tres horas que adivinar, y tú dejas de regalar tus noches una a una.
+# Di el precio y lo que incluye
+- **La duración.** Una hora, o una hora y media.
+- **El precio.** Para una persona y para una pareja, si es distinto.
+- **La sala.** Di si el alquiler está incluido o se paga aparte.
+# Reserva la hora solo cuando la pidan de verdad
+Un «quizá el jueves» no es una reserva. Deja la hora libre para otros hasta tener un día, una hora y un sí de los dos.
+# Decide cuándo ya es tarde
+Fija un solo plazo para los cambios y dilo cuando reserven. Un día es razonable para muchos profesores, porque te da la oportunidad de ofrecer la hora a otra persona.
+@ Dices una vez cuándo estás libre. Los bailarines ven esas horas, eligen una y la piden, y tú confirmas con una palabra en WhatsApp o un toque en tu app. Si no te va bien, propones otra. El lugar y el precio pueden aparecer también.
+
+= beginner-dance-course
+title: Cómo preparar un curso de baile para principiantes que la gente termine
+description: Cómo preparar un curso de baile para principiantes: cuántas semanas, precio único o por clase, qué decir antes de empezar y qué ofrecer al final.
+Quien se apunta a un curso viene con más facilidad un martes de lluvia que quien lo decide cada semana. Además, en un curso todos empiezan juntos y nadie se siente atrasado la primera noche.
+# Que sea corto
+De cuatro a seis semanas es una promesa que casi todos pueden cumplir. Pon una fecha de inicio y una de final, y evita las vacaciones escolares si tus alumnos tienen hijos.
+# Elige un precio único o por clase
+Un precio por todo el curso es sencillo y ayuda a volver. Pagar por clase hace más fácil probar, y también dejarlo. Si admites clases sueltas, decide hasta qué semana puede entrar alguien nuevo.
+# Responde a las dudas antes de la primera semana
+- **¿Hace falta pareja?** Di sí o no, en la primera línea.
+- **¿Qué me pongo?** Ropa cómoda, y qué zapatos sirven.
+- **¿Y si falto una semana?** Explica cómo pueden ponerse al día.
+# Prepara la semana de después
+Mucha gente lo deja solo porque el curso se acabó. Antes de la última clase, diles cuál es la siguiente y qué día, e invítalos por su nombre.
+@ Un mensaje crea el curso: las fechas, las plazas y el precio. Los bailarines se apuntan una vez a todas las clases y, cuando se llena, la siguiente persona entra en la lista de espera. En tu app ves quién está apuntado.
+
+= cancel-or-change-a-class
+title: Cómo avisar a los alumnos de que una clase se cancela o cambia de sitio
+description: Qué hacer cuando una clase de baile se cancela o cambia de sala: a quién avisar primero, qué escribir y cómo evitar que alguien encuentre la puerta cerrada.
+La sala se inunda a las cuatro y la clase es a las siete. Escribir el mensaje es fácil. Lo difícil es saber que lo han leído todos los que iban a venir.
+# Avisa primero a quienes van a venir
+Escribe a los que reservaron antes de publicar nada. Son los que se quedarían en la puerta. La publicación es para los demás.
+# Di cuatro cosas
+- **Qué clase.** El día, la hora y el nombre.
+- **Qué ha cambiado.** Se cancela, se mueve o empieza más tarde.
+- **Qué pasa ahora.** La nueva dirección, o la próxima clase a la que pueden ir.
+- **Qué pasa con su dinero.** Si la clase vuelve a su bono.
+# Pide una señal de que lo han visto
+Un pulgar arriba basta. Llama una hora antes a los pocos que no hayan contestado y deja una nota en la puerta para quien venga sin reserva.
+# Cámbialo en todas partes
+Tu web, tus redes y el calendario siguen mostrando el plan antiguo. Cuantos menos sitios lleves a mano, menos podrás olvidar.
+@ Escribes «cancela la clase del jueves». Ves quién tiene reserva y decides si se les avisa. Tus páginas y las respuestas del asistente cambian al momento, así que quien pregunte recibe el plan nuevo. WhatsApp tiene que aprobar tus mensajes antes de que el asistente pueda escribir primero a alguien que no ha escrito ese día; hasta entonces puedes escribirles tú.
+
+= organise-a-milonga
+title: Cómo organizar una milonga sin hacerlo todo tú
+description: Ayuda práctica para organizadores de milongas: la información que piden los bailarines, turnos para la puerta y los DJ, y una lista sencilla para la noche.
+Desde la pista, una buena milonga parece fácil. Detrás hay una persona que responde a las mismas cinco preguntas, busca a alguien para la puerta y espera que el DJ se haya acordado.
+# Pon las respuestas en un solo sitio
+- **Cuándo y dónde.** Con la hora de inicio, la de final y un mapa.
+- **Cuánto cuesta.** Y si se puede pagar con tarjeta.
+- **Quién pone la música.** El DJ o la orquesta.
+- **¿Hay milonga esta semana?** La pregunta que más mensajes trae antes de un festivo.
+# Pide ayuda con un mes de antelación
+Es más fácil decir que sí a una fecha dentro de tres semanas que a esta noche. Pregunta a tus ayudantes qué noches pueden, haz los turnos con sus respuestas y manda a cada uno solo sus noches.
+# Que la puerta sea sencilla
+Una persona, una lista y una forma de pagar. Si usas tarjetas de varias entradas, márcalas en la puerta y no de memoria al día siguiente.
+# Mira los números una vez al mes
+¿Cuánta gente vino y qué noches? Dos viernes flojos seguidos pueden ser el tiempo. Seis te están diciendo algo.
+@ Los bailarines preguntan cuándo es la próxima milonga y reciben la hora, el lugar y un mapa. Tus DJ y ayudantes dicen qué noches pueden y los turnos quedan preparados para que los apruebes. Esa noche, tu ayudante marca a quien llega en una lista en su móvil.
