@@ -74,3 +74,69 @@ Two lines are enough: it was good to have you, the next class is on Thursday, wo
 # Offer the next step, not everything
 Suggest one class at their level. A package can wait until the second or third visit, when they know they like it.
 @ You can set a price for a first class. Your app then shows who came for the first time and hasn't booked again, with a short message ready for you to change and send from your own WhatsApp. Nothing is sent without you.
+
+= private-dance-lessons
+title: How to organise private dance lessons without endless messages
+description: How to offer private dance lessons with less back and forth: fixed free times, a clear price, one place to ask and a rule for changes.
+"When are you free?" "What about Tuesday?" "Sorry, that's just gone." A private lesson can take longer to arrange than to teach. Most of that disappears when you decide a few things once.
+# Offer times, not your whole diary
+Choose the hours you want to teach privately and offer only those. It is easier for a student to pick from three times than to guess, and you stop giving away your evenings one by one.
+# Say the price and what it includes
+- **The length.** One hour, or an hour and a half.
+- **The price.** For one person and for a couple, if they differ.
+- **The room.** Say whether the hire is included or paid on top.
+# Hold a time only when it is asked for properly
+A "maybe Thursday" is not a booking. Keep the time free for others until you have a day, an hour and a yes from both of you.
+# Decide how late is too late
+Set one notice period for changes and tell people when they book. A day is common sense for many teachers, because it gives you a chance to offer the hour to someone else.
+@ You say once when you are free. Dancers see those times, choose one and ask, and you confirm with a word on WhatsApp or a tap in your app. If it doesn't suit you, you offer another time. The place and the price can be shown with it.
+
+= beginner-dance-course
+title: How to plan a beginners' dance course people finish
+description: How to plan a beginners' dance course: how many weeks, one price or pay as you go, what to say before week one and what to offer at the end.
+A beginner who signs up for a course is more likely to come on a rainy Tuesday than one who decides every week. A course also lets everyone start together, so nobody feels behind on their first evening.
+# Keep it short
+Four to six weeks is a promise most people can keep. Give it a first date and a last date, and avoid school holidays if your students have children.
+# Choose one price or pay as you go
+One price for the whole course is simple and helps people to come back. Paying by the class is easier to try, and easier to leave. If you allow single classes, decide until which week someone new can join.
+# Answer the worries before week one
+- **Do I need a partner?** Say yes or no, in the first line.
+- **What do I wear?** Comfortable clothes, and which shoes will do.
+- **What if I miss a week?** Tell them how they can catch up.
+# Plan the week after the last one
+Many people stop simply because the course ended. Before the last class, tell them which class comes next, on which day, and invite them by name.
+@ One message sets up the course: its dates, its places and its price. Dancers enrol once for every class, and when it is full the next person goes on a waiting list. You see who is enrolled in your app.
+
+= cancel-or-change-a-class
+title: How to tell students a dance class is cancelled or has moved
+description: What to do when a dance class is cancelled or changes room: who to tell first, what to write, and how to avoid someone at a locked door.
+The studio floods at four o'clock and the class is at seven. The message is easy to write. The hard part is being sure that everyone who was coming has read it.
+# Tell the people who are coming first
+Write to those who booked before you post anywhere. They are the ones who will stand outside. A post is for everyone else.
+# Say four things
+- **Which class.** The day, the time and the name.
+- **What changed.** Cancelled, moved, or later.
+- **What happens now.** The new address, or the next class they can come to.
+- **What happens to their money.** Whether the class goes back on their package.
+# Ask for a sign that they saw it
+A thumbs up is enough. Call the one or two who haven't answered an hour before, and leave a note on the door for anyone who didn't book.
+# Change it everywhere
+Your website, your social media and the calendar still show the old plan. The fewer places you keep by hand, the fewer you can forget.
+@ You write "cancel Thursday's class". You see who is booked, and you decide whether they are told. Your pages and your assistant's answers change at once, so anyone who asks gets the new plan. WhatsApp needs to approve your messages before the assistant can write first to someone who hasn't written that day; until then you can write to them yourself.
+
+= organise-a-milonga
+title: How to run a milonga without doing everything yourself
+description: Practical help for milonga organisers: the information dancers ask for, a rota for the door and the DJs, and a simple list on the night.
+A good milonga looks effortless from the dance floor. Behind it is one person answering the same five questions, looking for someone to do the door and hoping that the DJ remembered.
+# Put the answers in one place
+- **When and where.** With the start, the end and a map.
+- **How much.** And whether you take cards.
+- **Who is playing.** The DJ, or the orchestra.
+- **Is it on this week?** The question that brings most messages before a holiday.
+# Ask for help a month ahead
+People say yes more easily to a date in three weeks than to tonight. Ask your helpers which nights they can do, then make the rota from their answers and send each person their own nights.
+# Keep the door simple
+One person, one list and one way to pay. If you use a card of several entries, mark it at the door and not from memory the next day.
+# Look at the numbers once a month
+How many came, and on which nights? Two quiet Fridays in a row may be the weather. Six are telling you something.
+@ Dancers ask when the next milonga is and get the time, the place and a map. Your DJs and helpers say which nights they can do and the rota is prepared for you to approve. On the night, your helper ticks people in from a list on their phone.
