@@ -27,6 +27,7 @@ question is about what the product does, because this page must describe it trut
   `<!-- preview -->` tags by hand. A guide says only what the product does. The same script is on the three sites.
 - `brand/qr/`: the QR code, which opens `/links`. That address is printed: never move or remove the page.
 - Instagram: @tangocoordinator (owner, 25 Dec 2026); Alordem's is @alordem.ai.
+- Contact email on all three sites: alordem.management@gmail.com (owner, 25 Dec 2026), in place of his personal one.
 - `.vercelignore`: files kept off the public site (24 Dec 2026). A new internal note, script or folder must be added to it, or
   anyone can open it at the site's address.
 - `vercel.json`: the security headers Vercel sends (23 Dec 2026). Its Content-Security-Policy allows this site's own files
