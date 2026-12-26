@@ -22,6 +22,10 @@ question is about what the product does, because this page must describe it trut
 - `index.html`: the English page, the only source. Everything (styles, scripts, the demo chats) is inside it.
 - The "Between lessons" section (26 Dec 2026): eight features from the Alordem repository's `app/between.py`. The line "Gym
   software fills classes. We look after the art." is the owner's idea (help artists rather than gyms), used on Alordem's site too.
+- **Start your app** (owner, 26 Dec 2026: "Do the same for the Tango Coordinator website"), the same as on alordem.com: the hero's
+  form makes a preview in the browser from the words in `#c-words` (kept in the page so they are translated); "Create my app" needs
+  a WhatsApp number and posts it to `server.alordem.com/signup/ask` (`app/app_requests.py` in the alorden repository, whose `KINDS`
+  must have every chip here). If the server can't answer, WhatsApp opens with the message written for `ASK_NUMBER`.
 - `es/`, `pt/`, `it/`, `fr/`: written by `build_languages.py` from `i18n/<code>.json`. Never edit them by hand.
 - `build_pages.py` and `pages/` (25 Dec 2026, run by `build_languages.py`): the links page (`links/`, which the QR code opens), the
   guides for dance teachers (`guides/`), the preview shown when a link is shared, `sitemap.xml` and `robots.txt`. Words

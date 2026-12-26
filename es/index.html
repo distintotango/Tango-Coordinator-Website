@@ -485,12 +485,54 @@
 .dapp-points li { background: var(--card); border-radius: var(--radius); padding: 1rem 1.1rem; box-shadow: var(--shadow); }
 .dapp-points b { display: block; margin-bottom: .2rem; }
 @media (max-width: 900px) { .dapp-grid { grid-template-columns: 1fr; } }
-</style>
+
+    /* start your app (26 Dec 2026) */
+    .hero { padding: 2.1rem 0 3.5rem; }
+    .hero h1 { font-size: clamp(2.1rem, 4vw, 3rem); }
+    .hero .lead { font-size: 1.08rem; margin: .9rem 0 1.2rem; }
+    .hero .screen, .yours .screen { height: auto; min-height: 24rem; }
+    .hero .chat, .yours .chat { -webkit-mask-image: none; mask-image: none; }
+    .create { background: #fff; color: #1c2340; border-radius: var(--radius); padding: 1.3rem 1.5rem 1.1rem; max-width: 36rem; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
+    .create h2 { font-size: 1.8rem; margin: 0 0 .8rem; }
+    .create label, .create .c-label, .mine label { display: block; font-weight: 700; font-size: .95rem; margin: 0 0 .35rem; }
+    .create input, .mine input { width: 100%; font: inherit; color: #1c2340; background: #fff; padding: .7rem .9rem; border: 1px solid #a3a7b8; border-radius: 12px; }
+    .create input:focus-visible, .mine input:focus-visible, .chips button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .create .c-label { margin-top: .9rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1rem; }
+    .chips button { font: inherit; font-size: .95rem; font-weight: 600; padding: .45rem .9rem; border-radius: 999px; border: 1px solid #a3a7b8; background: #fff; color: #1c2340; cursor: pointer; }
+    .chips button[aria-pressed="true"] { background: #18234a; border-color: #18234a; color: #fff; }
+    .create .btn, .mine .btn { font: inherit; font-weight: 700; justify-content: center; width: 100%; cursor: pointer; }
+    .mine .btn:disabled { opacity: .6; }
+    .create .small, .mine .small { font-size: .88rem; color: #5e6480; margin: .7rem 0 0; }
+    .create .c-err, .mine .c-err { color: #a3182b; font-weight: 700; margin: 0 0 .7rem; font-size: .92rem; }
+    .yours { background: var(--cream); padding: 4rem 0; }
+    .yours h2, .chat-head b, .y-bar b { overflow-wrap: anywhere; } .yours h2:focus, .mine:focus { outline: none; }
+    .y-grid { display: grid; grid-template-columns: 1fr 1fr 1.1fr; gap: 2rem; align-items: center; margin-top: 2rem; }
+    .y-grid > * { min-width: 0; }
+    .y-app { background: #fbf8f3; color: #1c2340; border-radius: 1.9rem; overflow: hidden; display: flex; flex-direction: column; min-height: 28rem; font-size: .9rem; }
+    .y-bar { color: #fff; padding: 1rem; font-size: 1.1rem; }
+    .y-body { padding: .6rem .8rem; flex: 1; }
+    .y-label { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #a3243b; margin: .8rem .2rem .4rem; }
+    .y-card { background: #fff; border: 1px solid #e6e1d8; border-radius: 12px; padding: .7rem .8rem; }
+    .y-card b { display: block; } .y-card p { margin: .15rem 0 0; color: #5e6480; }
+    .y-btns { display: flex; gap: .4rem; margin-top: .55rem; }
+    .y-btns span { font-size: .8rem; font-weight: 700; border: 1px solid #c9cbd6; border-radius: 999px; padding: .2rem .7rem; }
+    .y-btns .go { background: #a3243b; border-color: #a3243b; color: #fff; }
+    .y-tabs { display: flex; justify-content: space-around; border-top: 1px solid #e6e1d8; background: #fff; padding: .6rem .3rem; font-size: .76rem; font-weight: 700; color: #666b82; }
+    .y-tabs .on { color: #18234a; }
+    .y-cap { text-align: center; font-weight: 700; margin: .8rem 0 0; }
+    .mine { background: #fff; color: #1c2340; border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); }
+    .mine h3 { font-size: 1.7rem; margin-bottom: .5rem; } .mine p { margin: 0 0 1rem; } .mine input { margin-bottom: .8rem; }
+    .mine .small a { color: #a3243b; }
+    .mine .trap { position: absolute; left: -9999px; width: 1px; }
+    @media (max-width: 980px) { .y-grid { grid-template-columns: 1fr 1fr; } .mine { grid-column: 1 / -1; } }
+    @media (max-width: 680px) { .y-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
 <script>if (innerWidth <= 860 || matchMedia("(prefers-reduced-motion: reduce)").matches) document.body.classList.add("static");</script>
 
-<div class="ribbon">Para artistas del tango: profesores, organizadores y artesanos. <a href="#contact">Habla con nosotros →</a></div>
+<div class="ribbon">Para artistas del tango: profesores, organizadores y artesanos. <a href="#create">Empieza tu app →</a></div>
 
 <nav class="nav" id="nav" aria-label="Main">
   <div class="wrap">
@@ -507,7 +549,7 @@
       <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="false" title="English"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#012169"/><path d="M0 0L40 30M40 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L40 30M40 0L0 30" stroke="#c8102e" stroke-width="2"/><path d="M20 0v30M0 15h40" stroke="#fff" stroke-width="10"/><path d="M20 0v30M0 15h40" stroke="#c8102e" stroke-width="6"/></svg>EN</button><button type="button" data-lang="es" lang="es" aria-pressed="true" title="Español"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#74acdf"/><rect y="10" width="40" height="10" fill="#fff"/><circle cx="31" cy="15" r="2.6" fill="#f6b40e"/><path d="M0 0H40L30 7.5H0Z" fill="#c60b1e"/><path d="M0 7.5H30L10 22.5H0Z" fill="#ffc400"/><path d="M0 22.5H10L0 30Z" fill="#c60b1e"/><rect x="6" y="10.5" width="4.5" height="6" rx="1" fill="#ad1519"/><rect x="6" y="9" width="4.5" height="1.6" fill="#c8b100"/></svg>ES</button><button type="button" data-lang="pt" lang="pt" aria-pressed="false" title="Português"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#009c3b"/><path d="M20 3L37 15L20 27L3 15Z" fill="#ffdf00"/><circle cx="20" cy="15" r="6.2" fill="#002776"/><path d="M0 0H16V18L0 30Z" fill="#006600"/><path d="M16 0H40L16 18Z" fill="#ff0000"/><circle cx="16" cy="12" r="4.6" fill="none" stroke="#ffdf00" stroke-width="1.5"/><rect x="14.2" y="9.8" width="3.6" height="4.6" rx=".8" fill="#fff" stroke="#ff0000" stroke-width=".9"/></svg>PT</button><button type="button" data-lang="it" lang="it" aria-pressed="false" title="Italiano"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#fff"/><rect width="13.4" height="30" fill="#009246"/><rect x="26.6" width="13.4" height="30" fill="#ce2b37"/></svg>IT</button><button type="button" data-lang="fr" lang="fr" aria-pressed="false" title="Français"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#fff"/><rect width="13.4" height="30" fill="#0055a4"/><rect x="26.6" width="13.4" height="30" fill="#ef4135"/></svg>FR</button></div>
     </div>
     <details class="lang-menu"><summary title="Language"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#74acdf"/><rect y="10" width="40" height="10" fill="#fff"/><circle cx="31" cy="15" r="2.6" fill="#f6b40e"/><path d="M0 0H40L30 7.5H0Z" fill="#c60b1e"/><path d="M0 7.5H30L10 22.5H0Z" fill="#ffc400"/><path d="M0 22.5H10L0 30Z" fill="#c60b1e"/><rect x="6" y="10.5" width="4.5" height="6" rx="1" fill="#ad1519"/><rect x="6" y="9" width="4.5" height="1.6" fill="#c8b100"/></svg><span>ES</span></summary><div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="false" title="English"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#012169"/><path d="M0 0L40 30M40 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L40 30M40 0L0 30" stroke="#c8102e" stroke-width="2"/><path d="M20 0v30M0 15h40" stroke="#fff" stroke-width="10"/><path d="M20 0v30M0 15h40" stroke="#c8102e" stroke-width="6"/></svg>EN</button><button type="button" data-lang="es" lang="es" aria-pressed="true" title="Español"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#74acdf"/><rect y="10" width="40" height="10" fill="#fff"/><circle cx="31" cy="15" r="2.6" fill="#f6b40e"/><path d="M0 0H40L30 7.5H0Z" fill="#c60b1e"/><path d="M0 7.5H30L10 22.5H0Z" fill="#ffc400"/><path d="M0 22.5H10L0 30Z" fill="#c60b1e"/><rect x="6" y="10.5" width="4.5" height="6" rx="1" fill="#ad1519"/><rect x="6" y="9" width="4.5" height="1.6" fill="#c8b100"/></svg>ES</button><button type="button" data-lang="pt" lang="pt" aria-pressed="false" title="Português"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#009c3b"/><path d="M20 3L37 15L20 27L3 15Z" fill="#ffdf00"/><circle cx="20" cy="15" r="6.2" fill="#002776"/><path d="M0 0H16V18L0 30Z" fill="#006600"/><path d="M16 0H40L16 18Z" fill="#ff0000"/><circle cx="16" cy="12" r="4.6" fill="none" stroke="#ffdf00" stroke-width="1.5"/><rect x="14.2" y="9.8" width="3.6" height="4.6" rx=".8" fill="#fff" stroke="#ff0000" stroke-width=".9"/></svg>PT</button><button type="button" data-lang="it" lang="it" aria-pressed="false" title="Italiano"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#fff"/><rect width="13.4" height="30" fill="#009246"/><rect x="26.6" width="13.4" height="30" fill="#ce2b37"/></svg>IT</button><button type="button" data-lang="fr" lang="fr" aria-pressed="false" title="Français"><svg class="flag" viewBox="0 0 40 30" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="30" fill="#fff"/><rect width="13.4" height="30" fill="#0055a4"/><rect x="26.6" width="13.4" height="30" fill="#ef4135"/></svg>FR</button></div></details>
-    <a class="btn btn-primary" href="#contact">Consultar</a>
+    <a class="btn btn-primary" href="#create">Crear mi app</a>
   </div>
 </nav>
 
@@ -516,35 +558,74 @@
     <div>
       <span class="eyebrow" style="color: var(--gold)">Para profesores, organizadores, maestros y tiendas de tango</span>
       <h1>Tú pones el tango. <em>Tu asistente se ocupa de la gestión, <span class="wa-word">en WhatsApp</span> y en tu app.</em></h1>
-      <p class="lead">Tango Coordinator es un asistente de reservas con IA en WhatsApp y una app, siempre en sintonía. Te conecta al instante con tus bailarines, ya sea que enseñes, organices una milonga, hagas zapatos o actúes en gira. Su tango se vuelve más fácil y más cercano a ti, y tú puedes centrarte en el tango en lugar de en horarios y organización.</p>
-      <p class="wa-badge"><span class="wa-dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.2 2 11.4c0 2 .7 3.9 1.9 5.4L2.8 22l5.4-1.4c1.2.5 2.5.8 3.8.8 5.5 0 10-4.2 10-9.4S17.5 2 12 2Z"/></svg></span><span>WhatsApp y una app, en sintonía, para ti y para tus bailarines. Nada que descargar de una tienda de apps.</span></p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="#what-you-do">Cuéntanos qué haces</a>
-        <a class="btn btn-ghost" href="#how">Mira cómo funciona</a>
-        <a class="btn btn-wa demo-try" hidden href="https://wa.me/?text=Hi!%20I%27d%20like%20to%20try%20the%20demo">Pide probar la demo</a>
-      </div>
-      <p class="note">Nada que configurar ni aprender: lo hacemos todo. Envías WhatsApps, o tocas en tu app.</p>
+      <p class="lead">¿Cuántas horas a la semana se te van en mensajes en vez de en el tango? Los bailarines reservan y preguntan por WhatsApp con sus palabras, y tú lo llevas todo desde WhatsApp o tu app.</p>
+      <form class="create" id="create" novalidate>
+        <h2>Empieza tu app hoy</h2>
+        <label for="c-name">Tu nombre, o el de tu escuela, milonga o tienda</label>
+        <input id="c-name" type="text" maxlength="40" autocomplete="organization" placeholder="Jane's Tango">
+        <span class="c-label" id="c-kind">¿A qué te dedicas sobre todo?</span>
+        <div class="chips" role="group" aria-labelledby="c-kind"><button type="button" id="create-teacher" data-kind="teacher" aria-pressed="true">Clases grupales</button><button type="button" id="create-privates" data-kind="privates" aria-pressed="false">Clases particulares</button><button type="button" id="create-milonga" data-kind="milonga" aria-pressed="false">Milongas o festivales</button><button type="button" id="create-maestro" data-kind="maestro" aria-pressed="false">Giras como maestro</button><button type="button" id="create-tangoshop" data-kind="tangoshop" aria-pressed="false">Zapatos o ropa de tango</button></div>
+        <p class="c-err" id="c-err1" role="alert" hidden>Escribe primero un nombre y mira cómo aparece.</p>
+        <button class="btn btn-primary" type="submit">Muéstrame mi app →</button>
+        <p class="small">Mirar es gratis. Nada de lo que escribes sale de esta página hasta que nos pidas crearla.</p>
+      </form>
+      <div class="ctas" style="margin-top:1rem"><a class="btn btn-wa demo-try" hidden href="https://wa.me/?text=Hi!%20I%27d%20like%20to%20try%20the%20demo">Pide probar la demo</a></div>
     </div>
     <div class="phone" aria-label="Example WhatsApp conversation">
       <div class="screen">
-        <div class="chat-head"><span class="avatar">JT</span><span><b>Jane's Tango</b><small>asistente automático</small></span></div>
-        <div class="chat" id="hero-chat">
-          <div class="msg me">El jueves sí, el sábado quizás. ¡Y voy con mi pareja!<span class="t">18:02</span></div>
-          <div class="msg bot">Genial, todo anotado:<br>• Jue 8 oct, 19:00 – Clase de milonga – VOY +1<br>• Sáb 10 oct, 11:00 – Taller de vals – QUIZÁS<br><br>Añade el jue 8 oct al calendario: <span class="link">book.janetango.com/cal/…</span><span class="t">18:02</span></div>
-          <div class="msg me">¿Dónde es la milonga este viernes?<span class="t">18:03</span></div>
-          <div class="msg bot"><b>Milonga del viernes</b> – Vie 9 oct, 21:00–01:00<br>Salón Rojo, 12 High St<br><span class="link">Mapa →</span><span class="t">18:03</span></div>
-          <div class="msg me">¿Puedo reservar una mesa para 4 allí?<span class="t">18:04</span></div>
-          <div class="msg bot">Hecho: mesa para 4 en la <b>Milonga del viernes</b>, vie 9 oct, 21:00. ¡Nos vemos allí!<span class="t">18:04</span></div>
-          <div class="msg me">¿Tiene Jane hueco para una clase particular la semana que viene? Una hora, el martes por la tarde si puede ser<span class="t">18:05</span></div>
-          <div class="msg bot">Jane tiene libre el mar 13 oct a las 18:00 o a las 19:30. ¿Qué te viene mejor?<span class="t">18:05</span></div>
-          <div class="msg me">A las 19:30, por favor<span class="t">18:06</span></div>
-          <div class="msg bot">Solicitada: clase particular, mar 13 oct, 19:30–20:30. Te escribo en cuanto Jane la confirme.<span class="t">18:06</span></div>
-          <div class="msg bot">Buenas noticias: Jane ha confirmado tu clase particular del mar 13 oct a las 19:30.<span class="t">18:41</span></div>
-        </div>
+        <div class="chat-head"><span class="avatar" id="h-av">JT</span><span><b id="h-name">Jane's Tango</b><small>asistente automático</small></span></div>
+        <div class="chat" id="h-chat"></div>
       </div>
     </div>
   </div>
 </header>
+
+<section class="yours" id="yours" hidden aria-live="polite">
+  <div class="wrap">
+    <span class="eyebrow">Una vista previa</span>
+    <h2 id="y-name" tabindex="-1"></h2>
+    <p class="lead">Así podría verse, con bailarines inventados. Tus clases, noches y precios se añaden cuando la preparamos, y una sola app lo hace todo si haces más de una cosa.</p>
+    <div class="y-grid">
+      <div>
+        <div class="phone"><div class="screen"><div class="chat-head"><span class="avatar" id="y-av"></span><span><b id="y-chat-name"></b><small>asistente automático</small></span></div><div class="chat" id="y-chat"></div></div></div>
+        <p class="y-cap">Tu asistente de WhatsApp</p>
+      </div>
+      <div>
+        <div class="phone"><div class="y-app">
+          <div class="y-bar" id="y-bar"><b id="y-app-name"></b></div>
+          <div class="y-body">
+            <p class="y-label" data-for="teach">Próximamente</p><p class="y-label" data-for="sell">Pedidos nuevos</p>
+            <div class="y-card"><b id="y-t1"></b><p id="y-l1"></p><div class="y-btns" data-for="sell"><span class="go">Confirmar</span><span>Rechazar</span></div></div>
+            <p class="y-label">Esperándote</p>
+            <div class="y-card"><b id="y-t2"></b><p id="y-l2"></p><div class="y-btns"><span class="go">Confirmar</span><span>Rechazar</span></div></div>
+          </div>
+          <div class="y-tabs" data-for="teach"><span class="on">Hoy</span><span>Pendiente</span><span>Alumnos</span><span>Chats</span></div>
+          <div class="y-tabs" data-for="sell"><span class="on">Pedidos</span><span>Productos</span><span>Clientes</span><span>Chats</span></div>
+        </div></div>
+        <p class="y-cap">Tu app</p>
+      </div>
+      <form class="mine" id="mine" novalidate>
+        <h3>¿Te gusta? Hazla tuya.</h3>
+        <p>Deja tu número de WhatsApp y te enviaremos allí tu invitación.</p>
+        <label for="m-number">Tu número de WhatsApp</label>
+        <input id="m-number" type="tel" inputmode="tel" autocomplete="tel" maxlength="28" placeholder="+44 7700 900123" aria-describedby="m-err">
+        <input class="trap" id="m-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="c-err" id="m-err" role="alert" hidden>Escribe el número completo con el prefijo del país, como +34 o +54.</p>
+        <button class="btn btn-primary" type="submit" id="m-send">Crear mi app</button>
+        <p class="small">Usamos tu número solo para escribirte sobre tu app, y lo borramos cuando te hayamos respondido o a los 90 días. <a href="#privacy">Privacidad</a></p>
+      </form>
+      <div class="mine" id="m-done" tabindex="-1" hidden><h3>Gracias. Lo tenemos.</h3><p>Te escribiremos por WhatsApp con tu invitación. Respondes unas preguntas, se crea tu app y después conectamos tu WhatsApp contigo.</p></div>
+      <div class="mine" id="m-chat" tabindex="-1" hidden><h3>Un toque más</h3><p>Envíanoslo por WhatsApp: el mensaje ya está escrito y te respondemos allí.</p><a class="btn btn-wa" id="m-chat-go" href="https://wa.me/447905188650" target="_blank" rel="noopener">Abrir WhatsApp</a><span id="m-words" hidden>¡Hola! Me gustaría tener mi propia app:</span></div>
+    </div>
+  </div>
+</section>
+<div id="c-words" hidden>
+  <ul data-k="teacher" data-name="Jane's Tango" data-colour="#a3243b"><li>¿Puedo ir el jueves? Voy con una amiga.</li><li>Reserva hecha para los dos: tango para principiantes, jueves a las 19:00.</li><li>¿Hay hueco para una clase particular la semana que viene?</li><li>Sí: el martes a las 18:00 o a las 19:30. ¿Qué te viene mejor?</li><li>Tango para principiantes, 19:00</li><li>14 vienen, 2 por primera vez</li><li>Clase particular, martes 19:30</li><li>Lo pide Sofia. Está en tus horas libres.</li></ul>
+  <ul data-k="privates" data-name="Leo's Tango" data-colour="#1f2e5c"><li>¿Hay hueco para una clase particular la semana que viene?</li><li>Sí: el martes a las 18:00 o a las 19:30. ¿Qué te viene mejor?</li><li>A las 19:30, por favor</li><li>Solicitado: martes a las 19:30. Te escribo en cuanto esté confirmado.</li><li>Clase particular, 17:00</li><li>Mia, una hora en Salón Rojo</li><li>Clase particular, martes 19:30</li><li>Lo pide Sofia. Está en tus horas libres.</li></ul>
+  <ul data-k="milonga" data-name="Milonga del Sur" data-colour="#5b2a6b"><li>¿Hay milonga el viernes?</li><li>Sí: el viernes de 21:00 a 01:00, en Salón Rojo.</li><li>¿Quién es el DJ y cuánto cuesta?</li><li>DJ Sofía, y la entrada cuesta £10.</li><li>Milonga del viernes, 21:00</li><li>DJ Sofía, en Salón Rojo</li><li>Los DJ del próximo mes están listos</li><li>No se avisa a ningún DJ hasta que digas que sí.</li></ul>
+  <ul data-k="maestro" data-name="Ana & Leo Tango" data-colour="#7a1e3a"><li>¿Cuándo estáis en París?</li><li>Del 12 al 16 de marzo. Hay un taller el sábado a las 15:00.</li><li>¿Queda también una clase particular?</li><li>Sí: el viernes a las 11:00 o a las 12:00, hora de París. ¿Qué te viene mejor?</li><li>París, del 12 al 16 de marzo</li><li>22 reservas en el taller del sábado</li><li>Clase particular, viernes 11:00</li><li>Lo pide Sofia, hora de París.</li></ul>
+  <ul data-k="tangoshop" data-name="Rosa's Shoes" data-colour="#8a3b12" data-sell><li>¿Tenéis los zapatos rojos en un 38?</li><li>Sí: los hay en el 38, a £120. ¿Quieres pedirlos?</li><li>¡Sí, por favor!</li><li>He pasado tu pedido: zapatos rojos, talla 38. Te aviso aquí cuando esté confirmado.</li><li>Zapatos rojos, talla 38</li><li>Sofia, £120 en total</li><li>Zapatos de práctica negros, talla 41</li><li>Leo pide un par para el viernes.</li></ul>
+</div>
 
 <section class="instep" id="in-step">
   <div class="wrap">
@@ -1185,6 +1266,7 @@
     </ol>
     <p>Si pides recordatorios y novedades, guardamos tu número y tu nombre de pila para enviártelos, hasta que respondas STOP. Los mensajes se borran a los 7 días y las reservas 90 días después de la clase. Cada escuela guarda además un historial de las clases a las que vino cada alumno y de sus bonos, hasta 2 años después de su última visita. Se guarda una copia de seguridad semanal de las reservas durante un mes como máximo. Las páginas de asistencia solo muestran nombres de pila, nunca números de teléfono. No vendemos datos, no mostramos publicidad ni usamos rastreo. Los mensajes y reservas los procesan nuestros proveedores solo para prestar el servicio: Meta (WhatsApp), Twilio (WhatsApp, durante las pruebas), Anthropic (la IA que lee los mensajes), Render (alojamiento, UE) y Neon (base de datos). Cada escuela es responsable de los datos de sus alumnos; nosotros los procesamos en su nombre. Cuando una escuela los activa, los correos para entrar se envían a través de Resend, y los pagos en línea se hacen en la propia página de Stripe, en la cuenta de Stripe de la escuela: los datos de la tarjeta nunca nos llegan. La web de una escuela solo lee su horario público y nunca guarda datos de nadie. Nunca usamos los datos de los clientes para entrenar modelos de IA, y solo usamos servicios de IA cuyas condiciones dicen que ellos tampoco lo hacen. Si no estás conforme con cómo hemos tratado tus datos, dínoslo por la misma vía: lo confirmamos en un plazo de 30 días y luego te contamos qué hemos encontrado. Por favor, no envíes a un asistente números de tarjeta, de cuenta o de documentos, contraseñas ni datos de salud: lo que reconoce se quita antes de guardarse, pero ningún control lo detecta todo.</p>
     <p>Cuando un profesor de baile las usa: las notas sobre qué trabajar se guardan un año, y las preguntas sobre baile, hasta 90 días. Un video de práctica solo se envía con el sí del alumno. El video lo guarda WhatsApp, no nosotros; nuestro enlace se borra a los 30 días, o a los 13 meses aproximadamente si el alumno aceptó guardarlo para verlo más adelante.</p>
+    <p>Si pides tu propia app aquí, guardamos el nombre, a qué te dedicas, tu número de WhatsApp y tu idioma, solo para escribirte sobre ella. Los borramos cuando te hemos respondido, o a los 90 días.</p>
     <p>Tango Coordinator lo gestiona Alordem (Nicholas Wild, con el nombre comercial Alordem), Londres, Reino Unido.</p>
     <p>Para ver o borrar tus datos, escribe a <a href="mailto:alordem.management@gmail.com">alordem.management@gmail.com</a>.</p>
   </div>
@@ -1219,6 +1301,66 @@
     show(".wa-demo", chat(ASK_NUMBER, "Hi! I'd like an invitation to try the demo"));
     show(".demo-try", chat(ASK_NUMBER, "Hi! I'd like an invitation to try the demo"));
   }
+</script>
+<script>
+  // "Start your app" (26 Dec 2026, the same as on alordem.com): the preview is made here, in the visitor's browser, from the
+  // words in #c-words (there so they are translated). Only "Create my app" sends anything, to Alordem's own server
+  // (app/app_requests.py in the alorden repository); if it can't answer, WhatsApp opens with the same words for ASK_NUMBER.
+  (() => {
+    const ASK_ADDRESS = "https://server.alordem.com/signup/ask";  // also in vercel.json's connect-src
+    const el = id => document.getElementById(id), opened = Date.now();
+    const KINDS = {};
+    document.querySelectorAll("#c-words ul").forEach(u => { const w = [...u.children].map(x => x.textContent); KINDS[u.dataset.k] = { name: u.dataset.name, colour: u.dataset.colour, sell: "sell" in u.dataset, msgs: w.slice(0, 4), app: w.slice(4) }; });
+    let kind = "teacher";
+    const initials = n => (n.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).slice(0, 2).map(w => w.match(/[\p{L}\p{N}]/u)[0]).join("") || "A").toUpperCase();
+    function fill(box, msgs) {
+      box.replaceChildren(...msgs.map((text, i) => {
+        const m = document.createElement("div"), t = document.createElement("span");
+        m.className = "msg " + (i % 2 ? "bot" : "me"); m.textContent = text;
+        t.className = "t"; t.textContent = i < 2 ? "18:02" : "18:03"; m.append(t); return m;
+      }));
+    }
+    function draw() {
+      const k = KINDS[kind], shown = el("c-name").value.trim() || k.name;
+      for (const p of ["h", "y"]) { el(p + "-av").textContent = initials(shown); el(p + "-av").style.background = k.colour; fill(el(p + "-chat"), k.msgs); }
+      for (const id of ["h-name", "y-chat-name", "y-name", "y-app-name"]) el(id).textContent = shown;
+      el("y-bar").style.background = k.colour;
+      ["y-t1", "y-l1", "y-t2", "y-l2"].forEach((id, i) => { el(id).textContent = k.app[i]; });
+      document.querySelectorAll("#yours [data-for]").forEach(x => { x.hidden = (x.dataset.for === "sell") !== k.sell; });
+      document.querySelectorAll("[data-kind]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.kind === kind)));
+    }
+    document.querySelectorAll("[data-kind]").forEach(b => b.addEventListener("click", () => { kind = b.dataset.kind; draw(); }));
+    el("c-name").addEventListener("input", () => { el("c-err1").hidden = true; draw(); });
+    el("create").addEventListener("submit", e => {
+      e.preventDefault();
+      if (!el("c-name").value.trim()) { el("c-err1").hidden = false; el("c-name").focus(); return; }
+      el("m-done").hidden = el("m-chat").hidden = true; el("mine").hidden = false;
+      draw(); el("yours").hidden = false; dispatchEvent(new Event("resize")); el("yours").scrollIntoView(); el("y-name").focus({ preventScroll: true });
+    });
+    el("m-number").addEventListener("input", () => { el("m-err").hidden = true; });
+    el("mine").addEventListener("submit", async e => {
+      e.preventDefault();
+      const number = el("m-number").value.trim(), digits = number.replace(/\D/g, "").replace(/^00/, "");
+      if (!/^(\+|00)[0-9 ()\-.]{7,28}$/.test(number) || digits.length < 8 || digits.length > 15 || digits[0] === "0") { el("m-err").hidden = false; el("m-number").focus(); return; }
+      const name = el("c-name").value.trim(), language = document.documentElement.lang.slice(0, 2);
+      let then = "m-chat";
+      el("m-send").disabled = true;
+      try {
+        const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 15000);
+        const r = await fetch(ASK_ADDRESS, { method: "POST", signal: stop.signal, credentials: "omit", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, kind, number, language, website: el("m-website").value, elapsed_ms: Date.now() - opened }) });
+        clearTimeout(timer);
+        if (r.status === 201) then = "m-done";
+        else if (r.status === 422) then = (await r.json()).fields.includes("number") ? "" : then;
+      } catch (_) {}
+      el("m-send").disabled = false;
+      if (!then) { el("m-err").hidden = false; return; }
+      if (then === "m-chat") el("m-chat-go").href = chat(ASK_NUMBER, el("m-words").textContent + " " + name + " (" + document.querySelector("[data-kind=" + kind + "]").textContent + ")");
+      el("mine").hidden = true; el(then).hidden = false; el(then).focus();
+    });
+    const wanted = () => { const k = location.hash.replace("#create-", ""); if (location.hash.startsWith("#create-") && k in KINDS) { kind = k; draw(); el("create").scrollIntoView(); } };
+    draw(); wanted(); addEventListener("hashchange", wanted);
+  })();
 </script>
 <script>
   // Mobile menu
@@ -1325,43 +1467,6 @@
     const want = asked || remembered() || fromPhone;
     if (want && want !== "en" && LANGS.includes(want)) location.replace(pageFor(want) + location.hash);
   }
-  // The hero chat plays by itself, like a real WhatsApp conversation, and starts again after a pause.
-  // Someone who has asked their device for less motion just sees the whole chat.
-  (function () {
-    const chat = document.getElementById("hero-chat");
-    if (calm.matches) return;
-    const msgs = Array.from(chat.querySelectorAll(".msg"));
-    const typing = document.createElement("div");
-    typing.className = "typing";
-    typing.setAttribute("aria-hidden", "true");
-    typing.innerHTML = "<i></i><i></i><i></i>";
-    chat.appendChild(typing);
-    chat.classList.add("live");
-    const wait = ms => new Promise(done => setTimeout(done, ms));
-    async function play() {
-      while (true) {
-        chat.classList.remove("fading");
-        msgs.forEach(m => m.classList.remove("shown"));
-        await wait(700);
-        for (const m of msgs) {
-          if (m.classList.contains("bot")) {
-            chat.insertBefore(typing, m);
-            typing.classList.add("shown");
-            await wait(1300);
-            typing.classList.remove("shown");
-          } else {
-            await wait(900);
-          }
-          m.classList.add("shown");
-          await wait(m.classList.contains("bot") ? 1900 : 1100);  // time to read the reply
-        }
-        await wait(6000);
-        chat.classList.add("fading");
-        await wait(700);
-      }
-    }
-    play();
-  })();
   // Packages: "Who are you?" Choose all that apply: the fundamentals and the extras always show, and each chosen
   // role adds its own card. Nothing chosen = every role shown. No package is highlighted over another.
   const hint = document.querySelector(".pick-hint");
