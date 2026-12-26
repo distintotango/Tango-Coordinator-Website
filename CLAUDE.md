@@ -20,6 +20,8 @@ never runs it. The product itself (the assistant, the teacher's and dancers' app
 question is about what the product does, because this page must describe it truthfully.
 
 - `index.html`: the English page, the only source. Everything (styles, scripts, the demo chats) is inside it.
+- The "Between lessons" section (26 Dec 2026): eight features from the Alordem repository's `app/between.py`. The line "Gym
+  software fills classes. We look after the art." is the owner's idea (help artists rather than gyms), used on Alordem's site too.
 - `es/`, `pt/`, `it/`, `fr/`: written by `build_languages.py` from `i18n/<code>.json`. Never edit them by hand.
 - `build_pages.py` and `pages/` (25 Dec 2026, run by `build_languages.py`): the links page (`links/`, which the QR code opens), the
   guides for dance teachers (`guides/`), the preview shown when a link is shared, `sitemap.xml` and `robots.txt`. Words
